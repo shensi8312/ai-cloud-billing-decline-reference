@@ -1,0 +1,396 @@
+[
+  {
+    "code": "prepaid_not_accepted",
+    "aliases": [
+      "We do not accept prepaid cards",
+      "prepaid card not supported",
+      "OpenAI API prepaid",
+      "GCP prepaid",
+      "Google Ads prepaid"
+    ],
+    "category": "stripe_ai",
+    "layer": "merchant",
+    "retryVerdict": "stop_switch",
+    "title": "Merchant Explicitly Blocks Prepaid BINs",
+    "meaning": "Merchants such as OpenAI API, Anthropic API, Google Cloud, and Google Ads explicitly reject BINs tagged as Prepaid in card-network tables regardless of available balance.",
+    "rootCauses": [
+      "The card's 6-digit BIN is classified as Prepaid in Visa/Mastercard tables.",
+      "High-abuse shared prepaid ranges are auto-blocked by Stripe Radar rules."
+    ],
+    "steps": [
+      "Do not retry the same prepaid card more than twice or you risk an account lock.",
+      "Inspect the first 6 digits in our BIN Lookup tool and switch to a Commercial corporate card or regulated debit/credit BIN.",
+      "For personal ChatGPT Plus only, iOS App Store in-app billing on an eligible regional Apple ID avoids web Stripe prepaid filtering."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] was rejected by [MERCHANT] because the BIN is classified as Prepaid. Do you offer a non-prepaid Commercial or Debit virtual card BIN for API/cloud billing?"
+  },
+  {
+    "code": "do_not_honor",
+    "aliases": [
+      "05",
+      "Your card was declined",
+      "do not honor",
+      "issuer declined",
+      "generic issuer refusal"
+    ],
+    "category": "issuer",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Generic Issuer Refusal (ISO 05 · do_not_honor)",
+    "meaning": "The transaction reached your card issuer, and the issuer refused authorization without returning a specific reason to the merchant.",
+    "rootCauses": [
+      "Cross-border card-not-present (CNP) spending or the merchant's MCC is blocked by default.",
+      "Issuer anti-fraud flagged the first foreign recurring charge or card spend cap is too low.",
+      "Available balance does not cover the bill plus a USD 1–5 auth hold or sales tax."
+    ],
+    "steps": [
+      "Verify in your card portal that the card is Active, cross-border e-commerce is enabled, and per-transaction limits exceed the bill by 20%.",
+      "Ensure available balance covers the invoice plus at least USD 5 for auth holds or tax.",
+      "Send the support script below to your card issuer so they can inspect the declined auth log and whitelist the merchant.",
+      "If it still returns do_not_honor after issuer confirmation, switch to a cleaner commercial BIN."
+    ],
+    "supportScript": "Hi Support, my virtual card ending in [LAST4] received a 'do_not_honor' (code 05) decline at [MERCHANT] for USD [AMOUNT] at [UTC TIME]. Could you check the authorization log and let me know if cross-border online payments or this merchant MCC need to be whitelisted?"
+  },
+  {
+    "code": "risk_payment_hold",
+    "aliases": [
+      "Risk Payment",
+      "Meta Ads payment failed",
+      "threshold billing failed",
+      "Account disabled unusual payment",
+      "ad account hold"
+    ],
+    "category": "ads",
+    "layer": "merchant",
+    "retryVerdict": "fix_then_retry",
+    "title": "Ad Account Risk Payment / Dynamic Threshold Failure",
+    "meaning": "Meta and TikTok postpaid ad accounts scale billing thresholds rapidly (USD 2 -> 25 -> 75 -> 250 -> 750+). When a rigid card cap or low balance declines a scaled bill, campaigns pause and Risk Payment locks can trigger.",
+    "rootCauses": [
+      "Card spend limit stayed at an initial low cap while Meta scaled the threshold to USD 250–750+.",
+      "Multiple ad accounts shared one card or cards were swapped rapidly in one session.",
+      "Issuer failed the USD 1 micro-authorization hold or timed out on 3DS verification."
+    ],
+    "steps": [
+      "Raise the dedicated ad card limit and balance to at least 1.5x your upcoming billing threshold before clicking Pay Now.",
+      "Enforce strict 1-card-per-ad-account isolation and never reuse a card from a suspended account.",
+      "Approve any 3DS challenge promptly and avoid swapping 3+ cards within minutes.",
+      "For teams spending USD 5k+/mo, move to corporate multi-card platforms (Airwallex or Payoneer Commercial) with balance alerts."
+    ],
+    "supportScript": "Hi Support, my corporate card ending in [LAST4] is used exclusively for Meta/Google Ads billing. A threshold charge of USD [AMOUNT] failed. Please confirm whether temporary pre-authorizations and 3DS verification are active on this BIN and increase the daily limit to USD [NEW_LIMIT]."
+  },
+  {
+    "code": "card_not_supported",
+    "aliases": [
+      "card_not_supported",
+      "not supported for this type of purchase",
+      "recurring not supported",
+      "merchant does not support this card"
+    ],
+    "category": "stripe_ai",
+    "layer": "issuer",
+    "retryVerdict": "stop_switch",
+    "title": "Card Does Not Support This Purchase Type",
+    "meaning": "The card issuer or network restricts this card from the requested transaction type — typically recurring subscriptions (MIT), cross-border e-commerce, or the settlement currency.",
+    "rootCauses": [
+      "A single-use/disposable virtual card was entered for a recurring subscription.",
+      "The card restricts international USD e-commerce or merchant-initiated recurring debits."
+    ],
+    "steps": [
+      "Ensure you did not enter a single-use disposable virtual card on a monthly subscription.",
+      "Switch to a multi-use commercial or multi-currency virtual card that supports recurring MIT billing."
+    ],
+    "supportScript": "Hi Support, card ending in [LAST4] returned 'card_not_supported' on [MERCHANT]. Does this virtual card support international USD merchant-initiated recurring (MIT) subscriptions?"
+  },
+  {
+    "code": "insufficient_funds",
+    "aliases": [
+      "51",
+      "insufficient_funds",
+      "not enough balance",
+      "balance too low",
+      "exceeds limit"
+    ],
+    "category": "issuer",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Insufficient Funds or Auth Buffer (ISO 51)",
+    "meaning": "Even when a plan costs USD 20 and your card holds USD 20, authorizations fail once FX buffer (1–3%), US state sales tax (6–10%), or a USD 1–5 verification hold is added.",
+    "rootCauses": [
+      "Card balance matched the headline plan price without buffer for auth holds, sales tax, or card fees.",
+      "Funds sit in the main wallet rather than allocated to the specific virtual card, or per-card cap is too low.",
+      "A previous USD 1–5 pending hold has not yet dropped off."
+    ],
+    "steps": [
+      "Use our Stablecoin Top-up Net Cost Calculator to calculate the exact gross deposit needed including buffer and card fees.",
+      "Keep at least USD 5–10 above the invoice amount (or +5% for non-USD billing).",
+      "Check card-level daily/monthly spend limits in addition to wallet balance."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] declined with 'insufficient_funds' for USD [AMOUNT] at [MERCHANT] even though my balance appears sufficient. Are there pending authorization holds, FX buffers, or per-card spend caps blocking it?"
+  },
+  {
+    "code": "authentication_required",
+    "aliases": [
+      "authentication_required",
+      "3DS failed",
+      "3D Secure",
+      "SCA required",
+      "OTP not received"
+    ],
+    "category": "avs_3ds",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "3D Secure (3DS 2.0 / SCA) Challenge Required or Failed",
+    "meaning": "The issuer or regional SCA rules (EEA/UK/SG) require an interactive 3DS 2.0 challenge, but the modal was blocked, timed out, or the card BIN lacks 3DS support.",
+    "rootCauses": [
+      "Browser privacy extensions or pop-up blockers killed the 3DS challenge iframe.",
+      "Issuer app push notifications were off or SMS OTP timed out.",
+      "Certain legacy prepaid virtual card BINs do not support interactive 3DS 2.0."
+    ],
+    "steps": [
+      "Retry in a clean browser window with ad-blockers disabled while keeping your card app open for push approval.",
+      "Switch your issuer's 3DS delivery channel to In-App Push or Email OTP if SMS is unreliable.",
+      "If your issuer does not support 3DS 2.0 on that BIN, move to a 3DS-capable card (Airwallex, Wise, or DCS DeCard)."
+    ],
+    "supportScript": "Hi Support, my checkout at [MERCHANT] failed with 'authentication_required' (3DS). Does card ending in [LAST4] support 3DS 2.0 push/OTP challenges, and how can I verify my 3DS notification channel?"
+  },
+  {
+    "code": "incorrect_zip",
+    "aliases": [
+      "incorrect_zip",
+      "AVS mismatch",
+      "postal code mismatch",
+      "billing address does not match",
+      "zip code check failed"
+    ],
+    "category": "avs_3ds",
+    "layer": "gateway",
+    "retryVerdict": "fix_then_retry",
+    "title": "AVS Billing ZIP or Street Number Mismatch",
+    "meaning": "US/CA/UK issuers run AVS checks comparing the checkout street number and postal code against the billing address on file. Even minor formatting drift or a mismatched ZIP triggers automatic gateway decline.",
+    "rootCauses": [
+      "The ZIP/postal code entered at checkout does not match the billing address saved on the card.",
+      "A US billing ZIP was entered for a non-US card whose issuer returns AVS unavailable/mismatch.",
+      "Leading zeros (e.g., New Hampshire 03101) were stripped when copy-pasting."
+    ],
+    "steps": [
+      "Copy the exact billing street number and postal code recorded in your card issuer dashboard.",
+      "Verify state-to-ZIP consistency (including leading zeros like 03101) with our Billing Address format reference.",
+      "For non-US cards (SG/HK/UK), use your issuer's actual registered regional format instead of forcing a US ZIP."
+    ],
+    "supportScript": "Hi Support, my payment at [MERCHANT] failed AVS ('incorrect_zip'). Could you confirm the exact billing street address and postal code currently registered for AVS on my virtual card ending in [LAST4]?"
+  },
+  {
+    "code": "fraudulent",
+    "aliases": [
+      "fraudulent",
+      "highest_risk_level",
+      "Stripe Radar blocked",
+      "Your card has been declined due to security",
+      "suspicious payment"
+    ],
+    "category": "stripe_ai",
+    "layer": "gateway",
+    "retryVerdict": "stop_switch",
+    "title": "High-Risk Fraud Rule Block (Stripe Radar / Merchant Risk)",
+    "meaning": "The payment was blocked by Stripe Radar or the merchant's anti-fraud engine before or during authorization—typically caused by datacenter/shared proxy IPs combined with high-abuse prepaid BINs or rapid retries.",
+    "rootCauses": [
+      "Shared/abused datacenter proxy IP or severe mismatch between IP geolocation and billing region.",
+      "The card BIN carries elevated dispute/chargeback scores across Stripe's network.",
+      "Repeated failed attempts from the same session/fingerprint triggered automatic escalation."
+    ],
+    "steps": [
+      "Stop retrying immediately and cool down for at least 24 hours to prevent permanent account termination (especially on Claude).",
+      "Ensure a clean, consistent residential/corporate network IP matching your legitimate billing region.",
+      "Switch to a regulated corporate or multi-currency card BIN with low dispute history."
+    ],
+    "supportScript": "Hi Support, my legitimate SaaS/AI subscription at [MERCHANT] was declined for security/fraud review on card ending in [LAST4]. Can you confirm whether the block occurred on your issuer side or if it was blocked at the merchant gateway?"
+  },
+  {
+    "code": "card_velocity_exceeded",
+    "aliases": [
+      "velocity_exceeded",
+      "Multiple requests. Please slow down",
+      "too many attempts",
+      "65",
+      "activity limit exceeded"
+    ],
+    "category": "stripe_ai",
+    "layer": "gateway",
+    "retryVerdict": "wait_24h",
+    "title": "Velocity / Rate Limit Lock (ISO 65 · Multiple Requests)",
+    "meaning": "Submitting multiple payment attempts (typically 3–5+) in a short window triggered either Stripe/OpenAI rate limiting ('Multiple requests. Please slow down') or the issuer's daily transaction count limit.",
+    "rootCauses": [
+      "Clicking Pay repeatedly or testing 3+ cards in a row after an initial decline.",
+      "Issuer enforces a default daily transaction-count cap on new virtual cards."
+    ],
+    "steps": [
+      "Wait a full 24 hours without triggering additional checkout attempts.",
+      "During the cooldown, diagnose the original decline code (buffer, AVS, or prepaid block) so your next single attempt succeeds."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] hit a velocity/activity limit ('card_velocity_exceeded'). Could you confirm my daily transaction count limit and reset the velocity counter if applicable?"
+  },
+  {
+    "code": "micro_auth_failed",
+    "aliases": [
+      "$0 auth failed",
+      "$1 verification failed",
+      "AWS $1 hold",
+      "card verification failed",
+      "authorization hold declined"
+    ],
+    "category": "ads",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "USD 0 / USD 1–5 Pre-Authorization Verification Failed",
+    "meaning": "AWS, GCP, Meta Ads, and OpenAI fire a temporary USD 0, USD 1, or USD 5 verification hold at bind time. Cards without USD 5 free balance or issuers rejecting zero-dollar auth fail immediately.",
+    "rootCauses": [
+      "Card balance is below USD 5 (OpenAI API commonly places a temporary USD 5 auth hold).",
+      "Issuer rejects $0 account verification requests or enforces a minimum transaction floor."
+    ],
+    "steps": [
+      "Ensure at least USD 5–10 of unencumbered balance sits on the card before binding.",
+      "If your card provider penalizes or blocks $0/$1 verification holds, migrate to a corporate virtual card."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] failed a temporary USD 0 / USD 1–5 card verification hold at [MERCHANT]. Does this BIN support zero-dollar and micro-authorization verification holds?"
+  },
+  {
+    "code": "transaction_not_allowed",
+    "aliases": [
+      "57",
+      "transaction_not_allowed",
+      "MCC blocked",
+      "merchant category blocked",
+      "international disabled"
+    ],
+    "category": "issuer",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Transaction / MCC Not Permitted by Issuer (ISO 57)",
+    "meaning": "The issuer explicitly forbids this card from transacting in the merchant's MCC category or cross-border channel (e.g., restricted corporate spend policy or excluded MCC list).",
+    "rootCauses": [
+      "Corporate card controls restricted allowed merchant categories on this sub-card.",
+      "Bank debit card has overseas online/CNP payments toggled off by default."
+    ],
+    "steps": [
+      "Enable Overseas Online / CNP spending in your issuer settings and check for active MCC restrictions.",
+      "If the issuer permanently excludes that merchant category, switch to a card that permits it."
+    ],
+    "supportScript": "Hi Support, my transaction at [MERCHANT] returned 'transaction_not_allowed' (ISO 57) on card ending in [LAST4]. Could you check if the merchant's MCC or international online transactions are restricted on this card?"
+  },
+  {
+    "code": "currency_not_supported",
+    "aliases": [
+      "currency_not_supported",
+      "non-USD blocked",
+      "unsupported settlement currency"
+    ],
+    "category": "issuer",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Settlement Currency Not Supported by Card",
+    "meaning": "Single-currency USD virtual cards can reject non-USD invoices (EUR, GBP, JPY, SGD), or the issuer blocks cross-currency settlement.",
+    "rootCauses": [
+      "Checkout auto-localized pricing to EUR/GBP/JPY while the card only settles USD.",
+      "Auto-FX conversion is disabled or unsupported on that card tier."
+    ],
+    "steps": [
+      "Change merchant billing currency to USD where possible (this also eliminates 1–3% FX fees).",
+      "For mandatory EUR/GBP/SGD/JPY spend, use native multi-currency wallets like Airwallex or Wise."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] returned 'currency_not_supported' when billed in [CURRENCY]. Does this card support multi-currency auto-FX settlement?"
+  },
+  {
+    "code": "incorrect_cvc",
+    "aliases": [
+      "incorrect_cvc",
+      "CVV mismatch",
+      "security code invalid",
+      "CVC check failed"
+    ],
+    "category": "avs_3ds",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Security Code (CVC / CVV) Check Failed",
+    "meaning": "The entered security code did not match the issuer's active value—often caused by typos or rotating dynamic CVVs inside fintech card apps.",
+    "rootCauses": [
+      "Dynamic rotating CVV expired before checkout submission.",
+      "Card was reissued with updated expiry or security code."
+    ],
+    "steps": [
+      "Refresh the card details inside your issuer app to copy the active MM/YY and 3-digit CVV.",
+      "For recurring subscriptions, confirm the card does not invalidate merchant tokens when CVV rotates."
+    ],
+    "supportScript": "Hi Support, checkout returned 'incorrect_cvc' on card ending in [LAST4]. Does this card use a rotating dynamic CVV that expires before recurring billing?"
+  },
+  {
+    "code": "expired_card",
+    "aliases": [
+      "expired_card",
+      "54",
+      "expiration date invalid",
+      "card expired"
+    ],
+    "category": "issuer",
+    "layer": "issuer",
+    "retryVerdict": "stop_switch",
+    "title": "Card Expired or Invalid Expiry Date (ISO 54)",
+    "meaning": "The card has passed its expiry date, was cancelled/frozen in the issuer dashboard, or MM/YY digits were reversed.",
+    "rootCauses": [
+      "An older virtual card expired or was archived by a team admin.",
+      "Browser autofill populated an outdated expiry date."
+    ],
+    "steps": [
+      "Bypass browser autofill and manually enter the active MM/YY from your card dashboard.",
+      "Add a backup corporate card on critical cloud/AI billing profiles so expired cards never halt production."
+    ],
+    "supportScript": "Hi Support, my virtual card ending in [LAST4] returned 'expired_card'. Could you confirm its active status and expiry date, or help me issue a replacement card?"
+  },
+  {
+    "code": "generic_decline",
+    "aliases": [
+      "generic_decline",
+      "Your card was declined without a reason",
+      "payment unsuccessful",
+      "card declined"
+    ],
+    "category": "stripe_ai",
+    "layer": "issuer",
+    "retryVerdict": "fix_then_retry",
+    "title": "Generic Unspecified Decline",
+    "meaning": "The issuer declined the charge without supplying a granular reason code. Retrying blindly without checking fundamentals quickly triggers velocity locks.",
+    "rootCauses": [
+      "Silent issuer block (disabled overseas spend, missing USD 5 buffer, or fraud score).",
+      "Combined BIN + IP geolocation risk score fell below merchant threshold."
+    ],
+    "steps": [
+      "Step 1: Confirm balance >= invoice + USD 5, card Active, and cross-border online spend enabled.",
+      "Step 2: Check our BIN Lookup tool—if tagged Prepaid, swap to a commercial/debit BIN for API/cloud merchants.",
+      "Step 3: Ask issuer support for the internal ISO response code behind the decline."
+    ],
+    "supportScript": "Hi Support, my card ending in [LAST4] got a 'generic_decline' at [MERCHANT] for USD [AMOUNT] around [UTC TIME]. Can you check the exact internal decline reason on your side?"
+  },
+  {
+    "code": "processing_error",
+    "aliases": [
+      "processing_error",
+      "try_again_later",
+      "issuer_not_available",
+      "91",
+      "network timeout"
+    ],
+    "category": "issuer",
+    "layer": "gateway",
+    "retryVerdict": "fix_then_retry",
+    "title": "Temporary Processing / Network Error (ISO 91)",
+    "meaning": "A transient network timeout or maintenance window occurred between the acquirer, card network, and issuer.",
+    "rootCauses": [
+      "Temporary issuer processor outage or maintenance window.",
+      "Transient gateway timeout during authorization round-trip."
+    ],
+    "steps": [
+      "Wait 10–15 minutes and inspect your card ledger to confirm no duplicate pending charge exists.",
+      "Retry once cleanly; if it fails again, switch to your backup card."
+    ],
+    "supportScript": "Hi Support, I received a 'processing_error' (ISO 91) on card ending in [LAST4] at [MERCHANT] for USD [AMOUNT]. Could you confirm no duplicate authorization hold was captured?"
+  }
+]

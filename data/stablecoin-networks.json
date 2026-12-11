@@ -1,0 +1,65 @@
+[
+  {
+    "id": "base",
+    "name": "Base (Ethereum L2)",
+    "tokens": "USDC",
+    "typicalWithdrawFeeUsd": 0.1,
+    "eta": "~15–30 sec",
+    "tier": "best",
+    "note": "Near-zero USDC withdrawal cost (~USD 0–0.10 on major exchanges) when the card supports Base."
+  },
+  {
+    "id": "arbitrum",
+    "name": "Arbitrum One (L2)",
+    "tokens": "USDT / USDC",
+    "typicalWithdrawFeeUsd": 0.15,
+    "eta": "~15–30 sec",
+    "tier": "best",
+    "note": "Supports both USDT & USDC with broad exchange and crypto-card support at ~USD 0.15."
+  },
+  {
+    "id": "polygon",
+    "name": "Polygon PoS",
+    "tokens": "USDT / USDC",
+    "typicalWithdrawFeeUsd": 0.2,
+    "eta": "~30–60 sec",
+    "tier": "best",
+    "note": "Low-cost network; always confirm whether the card expects native USDC or USDT."
+  },
+  {
+    "id": "bsc",
+    "name": "BNB Smart Chain (BEP20)",
+    "tokens": "USDT / USDC",
+    "typicalWithdrawFeeUsd": 0.25,
+    "eta": "~20–45 sec",
+    "tier": "best",
+    "note": "One of the most universally supported low-fee networks across crypto cards (~4–5x cheaper than TRC20)."
+  },
+  {
+    "id": "solana",
+    "name": "Solana (SPL)",
+    "tokens": "USDC / USDT",
+    "typicalWithdrawFeeUsd": 0.5,
+    "eta": "~10–20 sec",
+    "tier": "good",
+    "note": "Very fast finality; exchange withdrawal fees vary between USD 0.10 and USD 1.00."
+  },
+  {
+    "id": "trc20",
+    "name": "TRON (TRC20)",
+    "tokens": "USDT",
+    "typicalWithdrawFeeUsd": 1.2,
+    "eta": "~1–2 min",
+    "tier": "caution",
+    "note": "Common legacy default, but USD 1–1.50 withdrawal fees eat ~6% on a USD 20 AI top-up."
+  },
+  {
+    "id": "erc20",
+    "name": "Ethereum Mainnet (ERC20)",
+    "tokens": "USDT / USDC",
+    "typicalWithdrawFeeUsd": 5,
+    "eta": "~2–5 min",
+    "tier": "caution",
+    "note": "High variable gas/withdrawal fees (USD 3–12); avoid for top-ups under USD 1,000."
+  }
+]
