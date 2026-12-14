@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "2026-12",
+  "source": "https://yunviacard.com/en/esim",
+  "sourceZh": "https://yunviacard.com/esim",
+  "complianceNotice": "Official carrier SIM/eSIM reference only. YunviaCard does not sell SIM cards or run SMS relay services.",
+  "carriers": [
+    {
+      "slug": "giffgaff-uk",
+      "name": "giffgaff UK (+44)",
+      "country": "GB",
+      "format": "Physical SIM & eSIM",
+      "monthlyKeepAliveUsd": 0,
+      "activationOutsideHomeCountry": true,
+      "kycRequired": "None for standard PAYG SIM",
+      "keepAliveRule": "Send 1 paid SMS (~£0.30) or trigger balance change every 180 days; disable mobile data roaming to prevent £0.20/MB drain.",
+      "bestFor": "Lowest-cost long-term overseas SMS number (+44) for AI/SaaS/exchange OTPs on dual-SIM phones.",
+      "guideUrl": "https://yunviacard.com/en/guides/giffgaff-uk-sim-china-activation-keep-alive-guide"
+    },
+    {
+      "slug": "3hk-diy-esim",
+      "name": "3HK DIY Prepaid eSIM (+852)",
+      "country": "HK",
+      "format": "eSIM / Physical SIM",
+      "monthlyKeepAliveUsd": 0.4,
+      "activationOutsideHomeCountry": true,
+      "kycRequired": "Mandatory HK OFCA passport real-name verification",
+      "keepAliveRule": "Top up or renew annual package before SIM validity expires (often HK$20-HK$50/yr).",
+      "bestFor": "Hong Kong banking, brokerage, Apple ID, and Greater China roaming data + SMS.",
+      "guideUrl": "https://yunviacard.com/en/guides/hk-3hk-clubsim-esim-passport-realname-guide"
+    },
+    {
+      "slug": "clubsim-hk",
+      "name": "ClubSIM HK (+852)",
+      "country": "HK",
+      "format": "eSIM & Physical SIM",
+      "monthlyKeepAliveUsd": 0.65,
+      "activationOutsideHomeCountry": true,
+      "kycRequired": "Mandatory HK OFCA passport real-name verification",
+      "keepAliveRule": "Buy one HK$6 SMS pack every 365 days (~HK$6/yr) to extend number validity.",
+      "bestFor": "Ultra-cheap annual HK +852 SMS keep-alive for HK banks & overseas verification.",
+      "guideUrl": "https://yunviacard.com/en/guides/hk-3hk-clubsim-esim-passport-realname-guide"
+    },
+    {
+      "slug": "ultra-paygo-us",
+      "name": "Ultra Mobile PayGo (+1 US)",
+      "country": "US",
+      "format": "Physical SIM (T-Mobile MVNO)",
+      "monthlyKeepAliveUsd": 3,
+      "activationOutsideHomeCountry": true,
+      "kycRequired": "None for standard SIM activation",
+      "keepAliveRule": "$3/mo plan includes 100 mins + 100 SMS over Wi-Fi Calling natively on T-Mobile US carrier routing.",
+      "bestFor": "Users outside the US who specifically need a real US +1 mobile carrier number (non-VoIP) for strict US banking/SMS gates.",
+      "guideUrl": "https://yunviacard.com/en/guides/us-tello-vs-ultra-paygo-china-activation-truth-2026"
+    },
+    {
+      "slug": "tello-us",
+      "name": "Tello Mobile (+1 US)",
+      "country": "US",
+      "format": "eSIM & Physical SIM (T-Mobile MVNO)",
+      "monthlyKeepAliveUsd": 5,
+      "activationOutsideHomeCountry": false,
+      "kycRequired": "US billing/account setup; E911 address for Wi-Fi Calling",
+      "keepAliveRule": "2026 CRITICAL RULE: Initial SIM/eSIM activation must connect to a US domestic T-Mobile tower first before Wi-Fi Calling works abroad.",
+      "bestFor": "US residents, travelers activating while physically inside the US, or US-based founders keeping a $5/mo backup line.",
+      "guideUrl": "https://yunviacard.com/en/guides/us-tello-vs-ultra-paygo-china-activation-truth-2026"
+    }
+  ]
+}

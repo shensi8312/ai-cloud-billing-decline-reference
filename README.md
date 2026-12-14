@@ -1,10 +1,17 @@
-# AI, Cloud & Cross-Border Ads Billing Decline Reference (2026)
+# AI, Cloud & Cross-Border Billing Reference (2026)
 
-Open-source, machine-readable reference tables and FinOps troubleshooting checklists for developers, SaaS founders, and cross-border media buyers dealing with **Stripe / ISO card declines**, **OpenAI API / Claude / Cursor / AWS / GCP prepaid BIN blocks**, **AI Agent runaway spend circuit breakers**, and **Meta / Google Ads dynamic threshold billing**.
+Open-source, machine-readable reference datasets and FinOps troubleshooting checklists for developers, SaaS founders, and cross-border teams dealing with:
+- **Stripe / ISO 8583 card declines** (`prepaid_not_accepted`, `do_not_honor`, `risk_payment_hold`)
+- **OpenAI API / Claude / Cursor / AWS / GCP / Meta Ads BIN & AVS rules**
+- **US 5 zero-sales-tax states ZIP formatting** (`OR`, `DE`, `MT`, `NH` leading-zero caveat, `AK`)
+- **Corporate multi-currency virtual card comparison** (Airwallex HK/SG/AU vs Wise Business vs Revolut Business vs Payoneer)
+- **2026 overseas carrier SIM / eSIM activation & keep-alive rules** (giffgaff UK, 3HK, ClubSIM, Ultra Mobile PayGo, Tello US)
 
-Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility and global corporate/virtual card comparison hub.
+Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
 > **Interactive No-Signup Web Utilities (Free):**
+> - [4-Step Overseas Setup Wizard (SIM → Card → Top-up → 3DS)](https://yunviacard.com/en/setup) ([中文版](https://yunviacard.com/setup))
+> - [3-Card Side-by-Side Visual Comparator & Grade A–D Ratings](https://yunviacard.com/en/tools/compare) ([中文版](https://yunviacard.com/tools/compare))
 > - [Card Decline Code Decoder & Issuer Ticket Scripts](https://yunviacard.com/en/tools/decline-decoder) ([中文版](https://yunviacard.com/tools/decline-decoder))
 > - [16-Merchant AI / Cloud / Ads BIN & AVS/3DS Matrix](https://yunviacard.com/en/tools/merchant-checker) ([中文版](https://yunviacard.com/tools/merchant-checker))
 > - [10-Second Primary + Backup Card Stack Finder](https://yunviacard.com/en/tools/card-finder) ([中文版](https://yunviacard.com/tools/card-finder))
@@ -12,6 +19,7 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 > - [Stablecoin Multi-Chain Top-up Reverse Calculator](https://yunviacard.com/en/tools/crypto-topup-calculator) ([中文版](https://yunviacard.com/tools/crypto-topup-calculator))
 > - [Privacy-First 6-Digit BIN & AVS/3DS Lookup](https://yunviacard.com/en/tools/bin-lookup) ([中文版](https://yunviacard.com/tools/bin-lookup))
 > - [US 5 Tax-Free States Billing Address Format Reference](https://yunviacard.com/en/tools/address-generator) ([中文版](https://yunviacard.com/tools/address-generator))
+> - [Overseas Carrier SIM / eSIM 30-Second Picker](https://yunviacard.com/en/esim) ([中文版](https://yunviacard.com/esim))
 
 ---
 
@@ -22,10 +30,38 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 | [`data/decline-codes.json`](./data/decline-codes.json) | 16 | Stripe, ISO 8583 (`05`, `51`, `54`, `57`, `65`, `91`), OpenAI/Claude, and Meta/Google Ads decline codes with interception layer, anti-ban retry verdicts, fix checklists, and copy-ready issuer support scripts. |
 | [`data/merchant-matrix.json`](./data/merchant-matrix.json) | 16 | Payment gateways, prepaid BIN tolerance (`blocked` / `strict` / `moderate`), AVS & 3DS 2.0 strictness, and verification holds across OpenAI API, ChatGPT Plus, Claude, Cursor, GitHub Copilot, Midjourney, AWS, GCP, Cloudflare, Vercel, Meta Ads, Google Ads, TikTok Ads, Apple, and Shopify. |
 | [`data/stablecoin-networks.json`](./data/stablecoin-networks.json) | 7 | Indicative withdrawal fees and settlement speed across Base, Arbitrum One, Polygon PoS, BSC (BEP20), Solana, TRON (TRC20), and Ethereum (ERC20). |
+| [`data/us-tax-free-states-zip-reference.json`](./data/us-tax-free-states-zip-reference.json) | 5 | Reference matrix of the 5 US zero-sales-tax states (`OR`, `DE`, `MT`, `NH`, `AK`), ZIP prefix ranges, leading-zero AVS pitfalls (`03101`), and SaaS checkout notes. |
+| [`data/corporate-card-fx-comparison-2026.json`](./data/corporate-card-fx-comparison-2026.json) | 4 | Grade-A regulated corporate virtual card comparison covering Airwallex (HK/SG/AU/UK/US), Wise Business, Revolut Business, and Payoneer across licenses, FX spreads, and multi-card controls. |
+| [`data/overseas-sim-2026-matrix.json`](./data/overseas-sim-2026-matrix.json) | 5 | 2026 carrier SMS SIM/eSIM comparison covering giffgaff UK, 3HK DIY, ClubSIM HK, Ultra Mobile PayGo US, and Tello US (including Tello's 2026 US-tower first activation requirement). |
 
 ---
 
-## Quick Reference: High-Frequency Decline Codes
+## Quick Reference 1: Corporate Virtual Cards (HK / SG / AU / Global)
+
+| Provider | Grade | Key Licenses | USD Same-Currency FX | Multi-Card Ad/SaaS Controls | Deep-Dive Guide |
+| --- | --- | --- | --- | --- | --- |
+| **Airwallex** | **A** | HK MSO, SG MAS MPI, AU ASIC AFSL, UK FCA, EU DNB | **0%** | Unlimited virtual Visa cards + hard caps + Xero sync | [HK/SG Guide](https://yunviacard.com/en/guides/airwallex-hk-sg-corporate-card-guide) · [AU Guide](https://yunviacard.com/en/guides/airwallex-au-global-corporate-card-guide) |
+| **Wise Business** | **A** | UK FCA, SG MAS MPI, AU ASIC, US FinCEN | **0%** | Business/team cards + transparent mid-market payouts | [Airwallex vs Wise](https://yunviacard.com/en/guides/airwallex-vs-wise-business) |
+| **Revolut Business** | **A** | ECB Bank (EEA), UK FCA, SG MAS, AU ASIC | **0%** | Strong UK/EEA/AU team spend & subscription controls | [Corporate Cards Guide](https://yunviacard.com/en/guides/corporate-virtual-cards-overseas-teams) |
+| **Payoneer** | **A** | US MTL, Ireland CBI, HK MSO, SG MAS | **0%** | Commercial Mastercard for cross-border marketplace sellers | [Ads Multi-Card Guide](https://yunviacard.com/en/guides/meta-google-tiktok-ads-multi-card-guide) |
+
+---
+
+## Quick Reference 2: US 5 Zero-Sales-Tax States & AVS ZIP Pitfalls
+
+| State | Code | State / Local Tax | ZIP Prefix Range | AVS Formatting Note |
+| --- | --- | --- | --- | --- |
+| Oregon | `OR` | `0%` / `0%` | `97001-97920` | Safest all-around digital billing reference (e.g., Portland `97209`). |
+| Delaware | `DE` | `0%` / `0%` | `19701-19980` | Standard for US corporate entities (Wilmington `19801`). |
+| Montana | `MT` | `0%` / `0%` | `59001-59937` | No general state sales tax (Billings `59101`). |
+| New Hampshire | `NH` | `0%` / `0%` | `03031-03897` | **Watch leading `0`!** Preserving `03101` (not `3101`) prevents `incorrect_zip` AVS rejections. |
+| Alaska | `AK` | `0%` state | `99501-99950` | Select municipalities tax locally; Anchorage (`99501`) is `0%`. |
+
+Full walkthrough: [US Tax-Free States Billing Address Guide (EN)](https://yunviacard.com/en/guides/us-tax-free-states-billing-address) · [中文版](https://yunviacard.com/guides/us-tax-free-states-billing-address)
+
+---
+
+## Quick Reference 3: High-Frequency Decline Codes
 
 | Code / Error | Layer | Safe to Retry? | Primary Cause |
 | --- | --- | --- | --- |
@@ -53,6 +89,7 @@ Full deep-dive playbooks:
 - [AI Agent & Cloud Billing Circuit Breakers (EN)](https://yunviacard.com/en/guides/ai-agent-billing-circuit-breaker-virtual-cards) · [中文版](https://yunviacard.com/guides/ai-agent-billing-circuit-breaker-virtual-cards)
 - [Meta & Google Ads Phantom Declines & Card Statement Appeals (EN)](https://yunviacard.com/en/guides/meta-google-ads-phantom-declines-and-statements) · [中文版](https://yunviacard.com/guides/meta-google-ads-phantom-declines-and-statements)
 - [4 Safe Alternatives After Unlicensed VCC Shutdowns (EN)](https://yunviacard.com/en/guides/wildcard-shutdown-safe-alternatives-2026) · [中文版](https://yunviacard.com/guides/wildcard-shutdown-safe-alternatives-2026)
+- [2026 Overseas SIM Activation & Keep-Alive Guides (giffgaff / 3HK / Ultra PayGo)](https://yunviacard.com/en/esim) · [中文版](https://yunviacard.com/esim)
 
 ---
 

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "2026-12",
+  "source": "https://yunviacard.com/en/tools/compare",
+  "feeCalculatorUrl": "https://yunviacard.com/en/tools/fee-calculator",
+  "issuerRatingsGuideUrl": "https://yunviacard.com/en/guides/crypto-card-issuer-license-transparency-ratings-2026",
+  "providers": [
+    {
+      "slug": "airwallex",
+      "name": "Airwallex Corporate Virtual Cards",
+      "safetyGrade": "A",
+      "targetEntities": ["HK Limited", "SG Pte. Ltd.", "AU Pty Ltd / ABN", "UK Ltd", "US LLC / C-Corp", "EU"],
+      "regulatoryLicenses": ["HK Customs MSO", "Singapore MAS MPI", "Australia ASIC AFSL", "UK FCA", "EU DNB"],
+      "cardIssuanceFeeUsd": 0,
+      "sameCurrencyFxPct": 0,
+      "typicalCrossCurrencyFxPct": "0.4-0.6 (major pairs)",
+      "multiCardIsolation": "Unlimited virtual Visa cards with vendor-level monthly hard caps & Xero/NetSuite sync",
+      "profileUrl": "https://yunviacard.com/en/cards/airwallex",
+      "regionalGuides": [
+        "https://yunviacard.com/en/guides/airwallex-hk-sg-corporate-card-guide",
+        "https://yunviacard.com/en/guides/airwallex-au-global-corporate-card-guide",
+        "https://yunviacard.com/en/guides/airwallex-vs-wise-business"
+      ]
+    },
+    {
+      "slug": "wise-business",
+      "name": "Wise Business Multi-Currency Card",
+      "safetyGrade": "A",
+      "targetEntities": ["HK", "SG", "AU", "UK", "US", "EU", "CA"],
+      "regulatoryLicenses": ["UK FCA EMI", "Singapore MAS MPI", "Australia ASIC AFSL", "US FinCEN / State MTL"],
+      "cardIssuanceFeeUsd": 0,
+      "sameCurrencyFxPct": 0,
+      "typicalCrossCurrencyFxPct": "0.35-0.6 (mid-market + transparent fee)",
+      "multiCardIsolation": "Business & team virtual debit cards; ideal for global contractor payouts and lightweight card spend",
+      "profileUrl": "https://yunviacard.com/en/cards/wise-business",
+      "regionalGuides": [
+        "https://yunviacard.com/en/guides/airwallex-vs-wise-business"
+      ]
+    },
+    {
+      "slug": "revolut-business",
+      "name": "Revolut Business",
+      "safetyGrade": "A",
+      "targetEntities": ["UK", "EEA", "AU", "SG", "US"],
+      "regulatoryLicenses": ["Lithuania ECB Bank (EEA)", "UK FCA", "Singapore MAS MPI", "Australia ASIC"],
+      "cardIssuanceFeeUsd": 0,
+      "sameCurrencyFxPct": 0,
+      "typicalCrossCurrencyFxPct": "0 within plan allowance (weekday); 0.6%+ above / weekend markup",
+      "multiCardIsolation": "Strong team cards, subscription controls, and Xero/Slack approvals in UK/EEA/AU",
+      "profileUrl": "https://yunviacard.com/en/cards/revolut-business",
+      "regionalGuides": [
+        "https://yunviacard.com/en/guides/corporate-virtual-cards-overseas-teams"
+      ]
+    },
+    {
+      "slug": "payoneer",
+      "name": "Payoneer Commercial Mastercard",
+      "safetyGrade": "A",
+      "targetEntities": ["Global Cross-Border E-Commerce & Agencies (190+ markets)"],
+      "regulatoryLicenses": ["US FinCEN / State MTL", "Ireland CBI", "HK MSO", "Singapore MAS"],
+      "cardIssuanceFeeUsd": 0,
+      "sameCurrencyFxPct": 0,
+      "typicalCrossCurrencyFxPct": "Up to 3.5% on non-card-currency spend (0% when spending USD balance on USD ads)",
+      "multiCardIsolation": "Commercial Mastercard BIN widely accepted by Meta Ads, Google Ads, and Amazon seller fees",
+      "profileUrl": "https://yunviacard.com/en/cards/payoneer",
+      "regionalGuides": [
+        "https://yunviacard.com/en/guides/meta-google-tiktok-ads-multi-card-guide"
+      ]
+    }
+  ]
+}

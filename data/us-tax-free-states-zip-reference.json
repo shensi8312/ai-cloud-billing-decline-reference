@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2026-12",
+  "source": "https://yunviacard.com/en/tools/address-generator",
+  "guideUrlEn": "https://yunviacard.com/en/guides/us-tax-free-states-billing-address",
+  "guideUrlZh": "https://yunviacard.com/guides/us-tax-free-states-billing-address",
+  "complianceNotice": "Strictly for AVS postal/ZIP format reference and QA checkout testing. Never submit synthetic addresses as regulated KYC Proof of Address (POA).",
+  "states": [
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "stateSalesTaxPct": 0,
+      "localSalesTaxPct": 0,
+      "zipPrefixRange": "97001-97920",
+      "sampleMajorCities": ["Portland (97209)", "Salem (97301)", "Beaverton (97005)", "Eugene (97401)"],
+      "leadingZeroCaveat": false,
+      "avsNotes": "Zero state and zero local sales tax across all ZIP codes; most widely compatible for digital SaaS and AI subscription AVS formatting."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "stateSalesTaxPct": 0,
+      "localSalesTaxPct": 0,
+      "zipPrefixRange": "19701-19980",
+      "sampleMajorCities": ["Wilmington (19801)", "Newark (19711)", "Dover (19901)"],
+      "leadingZeroCaveat": false,
+      "avsNotes": "Zero state and zero local sales tax; standard choice for Delaware C-Corp/LLC corporate billing records."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "stateSalesTaxPct": 0,
+      "localSalesTaxPct": 0,
+      "zipPrefixRange": "59001-59937",
+      "sampleMajorCities": ["Billings (59101)", "Missoula (59801)", "Bozeman (59715)"],
+      "leadingZeroCaveat": false,
+      "avsNotes": "No general state sales tax; clean 5-digit ZIP formatting without leading zeros."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "stateSalesTaxPct": 0,
+      "localSalesTaxPct": 0,
+      "zipPrefixRange": "03031-03897",
+      "sampleMajorCities": ["Manchester (03101)", "Nashua (03060)", "Concord (03301)"],
+      "leadingZeroCaveat": true,
+      "avsNotes": "CRITICAL AVS TRAP: All NH ZIP codes begin with leading zero '0' (e.g., 03101). Ensure CSV/spreadsheet tools and checkout forms preserve all 5 digits or AVS returns incorrect_zip."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "stateSalesTaxPct": 0,
+      "localSalesTaxPct": 0,
+      "zipPrefixRange": "99501-99950",
+      "sampleMajorCities": ["Anchorage (99501)", "Fairbanks (99701)"],
+      "leadingZeroCaveat": false,
+      "avsNotes": "0% state sales tax, though select municipalities levy local sales tax; Anchorage (99501) has 0% local sales tax."
+    }
+  ]
+}
