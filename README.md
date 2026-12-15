@@ -1,5 +1,7 @@
 # AI, Cloud & Cross-Border Billing Reference (2026)
 
+> **[中文文档 / Chinese FinOps & SIM Guide (README.zh-CN.md)](./README.zh-CN.md)** · **[YunviaCard Interactive Hub](https://yunviacard.com/)**
+
 Open-source, machine-readable reference datasets and FinOps troubleshooting checklists for developers, SaaS founders, and cross-border teams dealing with:
 - **Stripe / ISO 8583 card declines** (`prepaid_not_accepted`, `do_not_honor`, `risk_payment_hold`)
 - **OpenAI API / Claude / Cursor / AWS / GCP / Meta Ads BIN & AVS rules**

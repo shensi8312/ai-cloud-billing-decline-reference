@@ -1,0 +1,47 @@
+# 2026 出海开发者与跨境团队支付排障、免税州与海外通信参考库（中文文档）
+
+> [English README](./README.md) · 由独立双语金融科技与工具站 **[YunviaCard](https://yunviacard.com/)** 持续维护（MIT 开源协议，不含任何敏感账号或闭源业务代码）。
+
+本仓库汇总了出海研发团队、独立开发者与跨境企业在接入 **OpenAI API / Claude / Cursor / AWS / GCP / Stripe / Meta Ads** 以及配置 **海外合规企业卡与保号电话卡** 过程中最常遇到的机器可读参考 JSON 数据集。
+
+---
+
+## 免登录免费在线实用工具（中英双语）
+
+- **Stripe / 广告 / 发卡行拒付码诊断器（含英文发卡行工单话术）**：https://yunviacard.com/tools/decline-decoder
+- **16 大 AI / 云 / 广告商户 BIN 与 AVS/3DS 兼容性矩阵**：https://yunviacard.com/tools/merchant-checker
+- **美国 5 大免税州账单地址标准格式参考（OR / DE / MT / NH / AK）**：https://yunviacard.com/tools/address-generator
+- **2026 海外保号电话卡与企业 VoIP 30 秒自检器（区分 Mobile 原生号 vs Quo VoIP）**：https://yunviacard.com/esim
+- **出海四步一条龙通关清单（电话卡 → 主备卡 → 充卡与 AVS → 3DS 防封）**：https://yunviacard.com/setup
+- **3 卡同屏对比器与底层持牌发卡行 A–D 安全评级**：https://yunviacard.com/tools/compare
+- **10 秒主卡 + 防锁备用卡组合决策器**：https://yunviacard.com/tools/card-finder
+- **虚拟卡与企业卡首年真实成本计算器**：https://yunviacard.com/tools/fee-calculator
+- **稳定币多链入金净额与损耗反推器（Base / Arbitrum / BSC vs ERC20）**：https://yunviacard.com/tools/crypto-topup-calculator
+- **隐私保护 6 位 BIN 查询（绝不接收完整卡号）**：https://yunviacard.com/tools/bin-lookup
+
+---
+
+## 2026 重点深度实操指南
+
+- **港新企业卡**：[2026 香港与新加坡公司开 Airwallex 企业卡实操与 Wise 对比](https://yunviacard.com/guides/airwallex-hk-sg-corporate-card-guide)
+- **澳洲企业卡**：[2026 澳洲公司 Airwallex 多币种企业卡、Xero 自动对账与省费指南](https://yunviacard.com/guides/airwallex-au-global-corporate-card-guide)
+- **AI Agent 防刷爆**：[Cursor / OpenAI API / AWS 防 Agent 死循环刷爆账单四层熔断架构](https://yunviacard.com/guides/ai-agent-billing-circuit-breaker-virtual-cards)
+- **海外电话卡保号**：
+  - [英国 giffgaff 实体卡国内充 £10 激活与 180 天零月租保号全图解](https://yunviacard.com/guides/giffgaff-uk-sim-china-activation-keep-alive-guide)
+  - [香港 ClubSIM / 3HK DIY 护照实名与内地激活教程](https://yunviacard.com/guides/hk-3hk-clubsim-esim-passport-realname-guide)
+  - [美国实体号真相：Tello 2026 美境首激活新规 vs Ultra Mobile PayGo vs 企业 VoIP（Quo）](https://yunviacard.com/guides/us-tello-vs-ultra-paygo-china-activation-truth-2026)
+
+---
+
+## 包含的 MIT 开源数据集（`/data`）
+
+| 文件 | 条目数 | 内容说明 |
+| --- | --- | --- |
+| [`data/decline-codes.json`](./data/decline-codes.json) | 16 | Stripe / ISO 8583 / OpenAI / Meta Ads 高频拒付码、拦截层与防封重试判定 |
+| [`data/merchant-matrix.json`](./data/merchant-matrix.json) | 16 | 16 大海外商户的支付网关、预付卡容忍度、AVS/3DS 严苛度与预授权缓冲 |
+| [`data/overseas-sim-2026-matrix.json`](./data/overseas-sim-2026-matrix.json) | 6 | 2026 海外原生移动号（giffgaff / 3HK / ClubSIM / Ultra PayGo / Tello）与企业 VoIP（Quo）线路类型与激活红线 |
+| [`data/corporate-card-fx-comparison-2026.json`](./data/corporate-card-fx-comparison-2026.json) | 4 | A 级持牌企业卡（Airwallex / Wise Business / Revolut Business / Payoneer）牌照与外币费率对比 |
+| [`data/us-tax-free-states-zip-reference.json`](./data/us-tax-free-states-zip-reference.json) | 5 | 美国 5 大免税州标准邮编区间与前导零（如 NH `03101`）AVS 校验注意事项 |
+| [`data/stablecoin-networks.json`](./data/stablecoin-networks.json) | 7 | 7 条主流稳定币网络（Base / Arbitrum / Polygon / BSC / Solana / TRC20 / ERC20）参考链费与到账速度 |
+
+> **合规边界**：本项目仅提供公开技术规范与持牌机构费率参考，不提供代办 KYC、实体 SIM 卡转卖、接码服务或任何绕过监管的操作。
