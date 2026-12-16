@@ -12,6 +12,8 @@ Open-source, machine-readable reference datasets and FinOps troubleshooting chec
 Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
 > **Interactive No-Signup Web Utilities (Free):**
+> - [IBAN Mod-97, SWIFT/BIC & US ABA Routing Validator (HK/SG/US/UK/EU Bank Directory)](https://yunviacard.com/en/tools/iban-swift-validator) ([中文版](https://yunviacard.com/tools/iban-swift-validator))
+> - [Stripe & PayPal Cross-Border Payout Fee Calculator (Forward & Reverse vs Wise / Airwallex)](https://yunviacard.com/en/tools/stripe-fee-calculator) ([中文版](https://yunviacard.com/tools/stripe-fee-calculator))
 > - [Pre-Checkout IP, Timezone & Stripe Radar Risk Checker (Stateless)](https://yunviacard.com/en/tools/payment-env-check) ([中文版](https://yunviacard.com/tools/payment-env-check))
 > - [LLM API Monthly Cost & Virtual Card Hard-Cap Calculator (Claude / GPT / o3 / Gemini / DeepSeek)](https://yunviacard.com/en/tools/ai-cost-calculator) ([中文版](https://yunviacard.com/tools/ai-cost-calculator))
 > - [4-Step Overseas Setup Wizard (SIM → Card → Top-up → 3DS)](https://yunviacard.com/en/setup) ([中文版](https://yunviacard.com/setup))
@@ -46,7 +48,7 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 | --- | --- | --- | --- | --- | --- |
 | **Airwallex** | **A** | HK MSO, SG MAS MPI, AU ASIC AFSL, UK FCA, EU DNB | **0%** | Unlimited virtual Visa cards + hard caps + Xero sync | [HK/SG Guide](https://yunviacard.com/en/guides/airwallex-hk-sg-corporate-card-guide) · [AU Guide](https://yunviacard.com/en/guides/airwallex-au-global-corporate-card-guide) |
 | **Wise Business** | **A** | UK FCA, SG MAS MPI, AU ASIC, US FinCEN | **0%** | Business/team cards + transparent mid-market payouts | [Airwallex vs Wise](https://yunviacard.com/en/guides/airwallex-vs-wise-business) |
-| **Revolut Business** | **A** | ECB Bank (EEA), UK FCA, SG MAS, AU ASIC | **0%** | Strong UK/EEA/AU team spend & subscription controls | [Corporate Cards Guide](https://yunviacard.com/en/guides/corporate-virtual-cards-overseas-teams) |
+| **Revolut Business** | **A** | ECB Bank (EEA), UK FCA, SG MAS, AU ASIC | **0%** | Strong UK/EEA/AU team spend & subscription controls | [Airwallex vs Revolut](https://yunviacard.com/en/guides/airwallex-vs-revolut-business-2026) · [Wise vs Revolut](https://yunviacard.com/en/guides/wise-business-vs-revolut-business-2026) |
 | **Payoneer** | **A** | US MTL, Ireland CBI, HK MSO, SG MAS | **0%** | Commercial Mastercard for cross-border marketplace sellers | [Ads Multi-Card Guide](https://yunviacard.com/en/guides/meta-google-tiktok-ads-multi-card-guide) |
 
 ---
@@ -90,6 +92,10 @@ Coding agents (Cursor, Claude Code, custom scripts) and auto-recharging APIs can
 4. **Destroy Sub-Card Instead of Reissuing Main Card:** Permanently closing a dedicated single-vendor virtual sub-card defeats Automatic Account Updater cleanly.
 
 Full deep-dive playbooks:
+- [Airwallex vs Revolut Business (2026): HK/SG/UK/EU FX, Wire & Corporate Cards (EN)](https://yunviacard.com/en/guides/airwallex-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)
+- [Wise Business vs Revolut Business (2026): Payouts, Multi-Currency IBANs & Team Cards (EN)](https://yunviacard.com/en/guides/wise-business-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/wise-business-vs-revolut-business-2026)
+- [RedotPay vs Bitget Card (2026): Fees, Settlement Currency & Pass Rates (EN)](https://yunviacard.com/en/guides/redotpay-vs-bitget-card-2026) · [中文版](https://yunviacard.com/guides/redotpay-vs-bitget-card-2026)
+- [DeCard vs RedotPay vs Roogoo (2026): Retail Virtual Card Risk & Cost Matrix (EN)](https://yunviacard.com/en/guides/decard-vs-redotpay-vs-roogoo-2026) · [中文版](https://yunviacard.com/guides/decard-vs-redotpay-vs-roogoo-2026)
 - [AI Agent & Cloud Billing Circuit Breakers (EN)](https://yunviacard.com/en/guides/ai-agent-billing-circuit-breaker-virtual-cards) · [中文版](https://yunviacard.com/guides/ai-agent-billing-circuit-breaker-virtual-cards)
 - [Meta & Google Ads Phantom Declines & Card Statement Appeals (EN)](https://yunviacard.com/en/guides/meta-google-ads-phantom-declines-and-statements) · [中文版](https://yunviacard.com/guides/meta-google-ads-phantom-declines-and-statements)
 - [4 Safe Alternatives After Unlicensed VCC Shutdowns (EN)](https://yunviacard.com/en/guides/wildcard-shutdown-safe-alternatives-2026) · [中文版](https://yunviacard.com/guides/wildcard-shutdown-safe-alternatives-2026)

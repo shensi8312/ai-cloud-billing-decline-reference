@@ -8,6 +8,8 @@
 
 ## 免登录免费在线实用工具（中英双语）
 
+- **IBAN（ISO 13616 Mod-97）/ SWIFT-BIC / 美国 ABA Routing 离线校验与港新美英欧银行速查**：https://yunviacard.com/tools/iban-swift-validator
+- **Stripe 与 PayPal 跨境收款手续费正向/反向计算器（对比 Airwallex / Wise Business 净到手）**：https://yunviacard.com/tools/stripe-fee-calculator
 - **AI 订阅与海外绑卡前网络环境自检器（零 IP 存储，检测 IP/时区/语言一致性）**：https://yunviacard.com/tools/payment-env-check
 - **AI 大模型 API 费用与虚拟卡防爆硬限额计算器（Claude / GPT-4.1 / o3 / Gemini 2.5 / DeepSeek）**：https://yunviacard.com/tools/ai-cost-calculator
 - **Stripe / 广告 / 发卡行拒付码诊断器（含英文发卡行工单话术）**：https://yunviacard.com/tools/decline-decoder
@@ -25,6 +27,12 @@
 
 ## 2026 重点深度实操指南
 
+- **企业卡横向对比**：
+  - [2026 Airwallex vs Revolut Business 深度对比：港新/英欧企业账户、汇率损耗与虚拟卡限额](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)
+  - [2026 Wise Business vs Revolut Business 深度对比：跨境电汇到账、多币种 IBAN 与团队卡](https://yunviacard.com/guides/wise-business-vs-revolut-business-2026)
+- **个人卡横向对比**：
+  - [2026 RedotPay vs Bitget Card 深度实测对比：开卡费、结算币种、AI/广告通过率与合规边界](https://yunviacard.com/guides/redotpay-vs-bitget-card-2026)
+  - [2026 DeCard vs RedotPay vs Roogoo 横向对比：风控隔离、充值损耗与首年综合成本](https://yunviacard.com/guides/decard-vs-redotpay-vs-roogoo-2026)
 - **港新企业卡**：[2026 香港与新加坡公司开 Airwallex 企业卡实操与 Wise 对比](https://yunviacard.com/guides/airwallex-hk-sg-corporate-card-guide)
 - **澳洲企业卡**：[2026 澳洲公司 Airwallex 多币种企业卡、Xero 自动对账与省费指南](https://yunviacard.com/guides/airwallex-au-global-corporate-card-guide)
 - **AI Agent 防刷爆**：[Cursor / OpenAI API / AWS 防 Agent 死循环刷爆账单四层熔断架构](https://yunviacard.com/guides/ai-agent-billing-circuit-breaker-virtual-cards)
