@@ -8,10 +8,12 @@
 
 ## 免登录免费在线实用工具（中英双语）
 
+- **AI 订阅与海外绑卡前网络环境自检器（零 IP 存储，检测 IP/时区/语言一致性）**：https://yunviacard.com/tools/payment-env-check
+- **AI 大模型 API 费用与虚拟卡防爆硬限额计算器（Claude / GPT-4.1 / o3 / Gemini 2.5 / DeepSeek）**：https://yunviacard.com/tools/ai-cost-calculator
 - **Stripe / 广告 / 发卡行拒付码诊断器（含英文发卡行工单话术）**：https://yunviacard.com/tools/decline-decoder
 - **16 大 AI / 云 / 广告商户 BIN 与 AVS/3DS 兼容性矩阵**：https://yunviacard.com/tools/merchant-checker
-- **美国 5 大免税州账单地址标准格式参考（OR / DE / MT / NH / AK）**：https://yunviacard.com/tools/address-generator
-- **2026 海外保号电话卡与企业 VoIP 30 秒自检器（区分 Mobile 原生号 vs Quo VoIP）**：https://yunviacard.com/esim
+- **美国 5 大免税州账单地址生成器（7 档场景一键预设：OR / DE / MT / JP / SG / HK / UK）**：https://yunviacard.com/tools/address-generator
+- **2026 海外保号电话卡 30 秒自检器 + 11 类手机型号 eSIM 兼容性秒查（国行/港版/美版/Pixel/安卓）**：https://yunviacard.com/esim
 - **出海四步一条龙通关清单（电话卡 → 主备卡 → 充卡与 AVS → 3DS 防封）**：https://yunviacard.com/setup
 - **3 卡同屏对比器与底层持牌发卡行 A–D 安全评级**：https://yunviacard.com/tools/compare
 - **10 秒主卡 + 防锁备用卡组合决策器**：https://yunviacard.com/tools/card-finder

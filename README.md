@@ -12,6 +12,8 @@ Open-source, machine-readable reference datasets and FinOps troubleshooting chec
 Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
 > **Interactive No-Signup Web Utilities (Free):**
+> - [Pre-Checkout IP, Timezone & Stripe Radar Risk Checker (Stateless)](https://yunviacard.com/en/tools/payment-env-check) ([中文版](https://yunviacard.com/tools/payment-env-check))
+> - [LLM API Monthly Cost & Virtual Card Hard-Cap Calculator (Claude / GPT / o3 / Gemini / DeepSeek)](https://yunviacard.com/en/tools/ai-cost-calculator) ([中文版](https://yunviacard.com/tools/ai-cost-calculator))
 > - [4-Step Overseas Setup Wizard (SIM → Card → Top-up → 3DS)](https://yunviacard.com/en/setup) ([中文版](https://yunviacard.com/setup))
 > - [3-Card Side-by-Side Visual Comparator & Grade A–D Ratings](https://yunviacard.com/en/tools/compare) ([中文版](https://yunviacard.com/tools/compare))
 > - [Card Decline Code Decoder & Issuer Ticket Scripts](https://yunviacard.com/en/tools/decline-decoder) ([中文版](https://yunviacard.com/tools/decline-decoder))
@@ -20,8 +22,8 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 > - [Virtual Card Year-1 Real Cost Calculator](https://yunviacard.com/en/tools/fee-calculator) ([中文版](https://yunviacard.com/tools/fee-calculator))
 > - [Stablecoin Multi-Chain Top-up Reverse Calculator](https://yunviacard.com/en/tools/crypto-topup-calculator) ([中文版](https://yunviacard.com/tools/crypto-topup-calculator))
 > - [Privacy-First 6-Digit BIN & AVS/3DS Lookup](https://yunviacard.com/en/tools/bin-lookup) ([中文版](https://yunviacard.com/tools/bin-lookup))
-> - [US 5 Tax-Free States Billing Address Format Reference](https://yunviacard.com/en/tools/address-generator) ([中文版](https://yunviacard.com/tools/address-generator))
-> - [Overseas Carrier SIM / eSIM 30-Second Picker](https://yunviacard.com/en/esim) ([中文版](https://yunviacard.com/esim))
+> - [US 5 Tax-Free States Billing Address Format Reference & 1-Click Presets](https://yunviacard.com/en/tools/address-generator) ([中文版](https://yunviacard.com/tools/address-generator))
+> - [Overseas Carrier SIM / eSIM 30-Second Picker & Phone Model eSIM Compatibility Checker](https://yunviacard.com/en/esim) ([中文版](https://yunviacard.com/esim))
 
 ---
 
