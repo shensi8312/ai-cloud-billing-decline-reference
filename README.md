@@ -47,7 +47,7 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 | Provider | Grade | Key Licenses | USD Same-Currency FX | Multi-Card Ad/SaaS Controls | Deep-Dive Guide |
 | --- | --- | --- | --- | --- | --- |
 | **Airwallex** | **A** | HK MSO, SG MAS MPI, AU ASIC AFSL, UK FCA, EU DNB | **0%** | Unlimited virtual Visa cards + hard caps + Xero sync | [HK/SG Guide](https://yunviacard.com/en/guides/airwallex-hk-sg-corporate-card-guide) · [AU Guide](https://yunviacard.com/en/guides/airwallex-au-global-corporate-card-guide) |
-| **Wise Business** | **A** | UK FCA, SG MAS MPI, AU ASIC, US FinCEN | **0%** | Business/team cards + transparent mid-market payouts | [Airwallex vs Wise](https://yunviacard.com/en/guides/airwallex-vs-wise-business) |
+| **Wise Business** | **A** | UK FCA, SG MAS MPI, AU ASIC, US FinCEN | **0%** | Business/team cards + transparent mid-market payouts | [KYB & Payout Guide](https://yunviacard.com/en/guides/wise-business-account-opening-kyb-payout-guide) · [Airwallex vs Wise](https://yunviacard.com/en/guides/airwallex-vs-wise-business) |
 | **Revolut Business** | **A** | ECB Bank (EEA), UK FCA, SG MAS, AU ASIC | **0%** | Strong UK/EEA/AU team spend & subscription controls | [Airwallex vs Revolut](https://yunviacard.com/en/guides/airwallex-vs-revolut-business-2026) · [Wise vs Revolut](https://yunviacard.com/en/guides/wise-business-vs-revolut-business-2026) |
 | **Payoneer** | **A** | US MTL, Ireland CBI, HK MSO, SG MAS | **0%** | Commercial Mastercard for cross-border marketplace sellers | [Ads Multi-Card Guide](https://yunviacard.com/en/guides/meta-google-tiktok-ads-multi-card-guide) |
 
@@ -92,6 +92,7 @@ Coding agents (Cursor, Claude Code, custom scripts) and auto-recharging APIs can
 4. **Destroy Sub-Card Instead of Reissuing Main Card:** Permanently closing a dedicated single-vendor virtual sub-card defeats Automatic Account Updater cleanly.
 
 Full deep-dive playbooks:
+- [Wise Business Account Setup Guide (2026): SG / HK / US LLC KYB Approval, Local Bank Details & Mid-Market Payouts (EN)](https://yunviacard.com/en/guides/wise-business-account-opening-kyb-payout-guide) · [中文版](https://yunviacard.com/guides/wise-business-account-opening-kyb-payout-guide)
 - [Airwallex vs Revolut Business (2026): HK/SG/UK/EU FX, Wire & Corporate Cards (EN)](https://yunviacard.com/en/guides/airwallex-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)
 - [Wise Business vs Revolut Business (2026): Payouts, Multi-Currency IBANs & Team Cards (EN)](https://yunviacard.com/en/guides/wise-business-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/wise-business-vs-revolut-business-2026)
 - [RedotPay vs Bitget Card (2026): Fees, Settlement Currency & Pass Rates (EN)](https://yunviacard.com/en/guides/redotpay-vs-bitget-card-2026) · [中文版](https://yunviacard.com/guides/redotpay-vs-bitget-card-2026)

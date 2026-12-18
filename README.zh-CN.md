@@ -27,6 +27,7 @@
 
 ## 2026 重点深度实操指南
 
+- **Wise Business 企业开户图解**：[2026 Wise Business 多币种企业户开户全图解：新加坡 / 香港 / 美国 LLC 一次性过 KYB、本地收款与省 80% 汇损实操](https://yunviacard.com/guides/wise-business-account-opening-kyb-payout-guide)
 - **企业卡横向对比**：
   - [2026 Airwallex vs Revolut Business 深度对比：港新/英欧企业账户、汇率损耗与虚拟卡限额](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)
   - [2026 Wise Business vs Revolut Business 深度对比：跨境电汇到账、多币种 IBAN 与团队卡](https://yunviacard.com/guides/wise-business-vs-revolut-business-2026)
