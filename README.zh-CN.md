@@ -8,6 +8,7 @@
 
 ## 免登录免费在线实用工具（中英双语）
 
+- **2027 ChatGPT Plus / Claude / 美区 App 充值省钱比价器（Wise 个人卡 vs Roogoo + OKX L2 vs 礼品卡/代充实算）**：https://yunviacard.com/tools/subscription-savings-calculator
 - **IBAN（ISO 13616 Mod-97）/ SWIFT-BIC / 美国 ABA Routing 离线校验与港新美英欧银行速查**：https://yunviacard.com/tools/iban-swift-validator
 - **Stripe 与 PayPal 跨境收款手续费正向/反向计算器（对比 Airwallex / Wise Business 净到手）**：https://yunviacard.com/tools/stripe-fee-calculator
 - **AI 订阅与海外绑卡前网络环境自检器（零 IP 存储，检测 IP/时区/语言一致性）**：https://yunviacard.com/tools/payment-env-check
@@ -25,8 +26,12 @@
 
 ---
 
-## 2026 重点深度实操指南
+## 2026–2027 重点深度实操指南
 
+- **2027 个人 AI / 留学 / 美区消费省钱图解**：
+  - [2027 美区 Apple ID 注册与免税州账单地址图解教程（俄勒冈 OR / 特拉华 DE 零税防封版）](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide)
+  - [2027 ChatGPT Plus / Claude Pro / Cursor 怎么付最省钱？（5 大渠道全年实算对比）](https://yunviacard.com/guides/chatgpt-claude-subscription-cheapest-payment-2027)
+  - [2027 圣诞与春节出国旅游/留学换汇指南：Wise 个人多币种卡 vs 国内银行双币信用卡](https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027)
 - **Wise Business 企业开户图解**：[2026 Wise Business 多币种企业户开户全图解：新加坡 / 香港 / 美国 LLC 一次性过 KYB、本地收款与省 80% 汇损实操](https://yunviacard.com/guides/wise-business-account-opening-kyb-payout-guide)
 - **企业卡横向对比**：
   - [2026 Airwallex vs Revolut Business 深度对比：港新/英欧企业账户、汇率损耗与虚拟卡限额](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)

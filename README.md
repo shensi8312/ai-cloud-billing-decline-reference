@@ -12,6 +12,7 @@ Open-source, machine-readable reference datasets and FinOps troubleshooting chec
 Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
 > **Interactive No-Signup Web Utilities (Free):**
+> - [2027 AI & US App Subscription Savings Calculator (Wise Personal vs Roogoo + OKX L2 vs Gift Cards & Resellers)](https://yunviacard.com/en/tools/subscription-savings-calculator) ([中文版](https://yunviacard.com/tools/subscription-savings-calculator))
 > - [IBAN Mod-97, SWIFT/BIC & US ABA Routing Validator (HK/SG/US/UK/EU Bank Directory)](https://yunviacard.com/en/tools/iban-swift-validator) ([中文版](https://yunviacard.com/tools/iban-swift-validator))
 > - [Stripe & PayPal Cross-Border Payout Fee Calculator (Forward & Reverse vs Wise / Airwallex)](https://yunviacard.com/en/tools/stripe-fee-calculator) ([中文版](https://yunviacard.com/tools/stripe-fee-calculator))
 > - [Pre-Checkout IP, Timezone & Stripe Radar Risk Checker (Stateless)](https://yunviacard.com/en/tools/payment-env-check) ([中文版](https://yunviacard.com/tools/payment-env-check))
@@ -92,6 +93,9 @@ Coding agents (Cursor, Claude Code, custom scripts) and auto-recharging APIs can
 4. **Destroy Sub-Card Instead of Reissuing Main Card:** Permanently closing a dedicated single-vendor virtual sub-card defeats Automatic Account Updater cleanly.
 
 Full deep-dive playbooks:
+- [2027 US Apple ID Tax-Free Billing Address & Setup Guide (OR/DE 0% Tax, Zero-Ban Rules) (EN)](https://yunviacard.com/en/guides/us-apple-id-tax-free-address-2027-guide) · [中文版](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide)
+- [2027 Cheapest Way to Pay for ChatGPT Plus, Claude Pro & Cursor (5-Channel Math) (EN)](https://yunviacard.com/en/guides/chatgpt-claude-subscription-cheapest-payment-2027) · [中文版](https://yunviacard.com/guides/chatgpt-claude-subscription-cheapest-payment-2027)
+- [2027 Wise Personal Card vs Domestic Credit Cards for Overseas Travel & Study Abroad (EN)](https://yunviacard.com/en/guides/wise-personal-vs-credit-card-overseas-travel-2027) · [中文版](https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027)
 - [Wise Business Account Setup Guide (2026): SG / HK / US LLC KYB Approval, Local Bank Details & Mid-Market Payouts (EN)](https://yunviacard.com/en/guides/wise-business-account-opening-kyb-payout-guide) · [中文版](https://yunviacard.com/guides/wise-business-account-opening-kyb-payout-guide)
 - [Airwallex vs Revolut Business (2026): HK/SG/UK/EU FX, Wire & Corporate Cards (EN)](https://yunviacard.com/en/guides/airwallex-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/airwallex-vs-revolut-business-2026)
 - [Wise Business vs Revolut Business (2026): Payouts, Multi-Currency IBANs & Team Cards (EN)](https://yunviacard.com/en/guides/wise-business-vs-revolut-business-2026) · [中文版](https://yunviacard.com/guides/wise-business-vs-revolut-business-2026)
