@@ -35,6 +35,7 @@
   - [2027 英国与欧洲 30+ 国跨国漫游 eSIM 指南：覆盖瑞士/英国防断网 + 欧/英/瑞三币种刷卡防 DCC 宰客](https://yunviacard.com/guides/uk-europe-30-countries-esim-wise-card-2027-guide)
   - [2027 韩国与台湾自由行电话卡/eSIM 实名攻略：仁川/桃园机场取卡对比、T-money 与无现金刷卡指南](https://yunviacard.com/guides/korea-taiwan-travel-sim-esim-realname-2027-guide)
 - **2027 个人 AI / 留学 / 美区消费省钱图解**：
+  - [2027 国内如何支付 ChatGPT Plus / Claude / Cursor？3 分钟零代充一步一步付款教程（3 选 1 按口袋分流）](https://yunviacard.com/guides/how-to-pay-chatgpt-plus-claude-cursor-2027-guide)
   - [2027 美区 Apple ID 注册与免税州账单地址图解教程（俄勒冈 OR / 特拉华 DE 零税防封版）](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide)
   - [2027 ChatGPT Plus / Claude Pro / Cursor 怎么付最省钱？（5 大渠道全年实算对比）](https://yunviacard.com/guides/chatgpt-claude-subscription-cheapest-payment-2027)
   - [2027 圣诞与春节出国旅游/留学换汇指南：Wise 个人多币种卡 vs 国内银行双币信用卡](https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027)
