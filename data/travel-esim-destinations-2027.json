@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2026-12-23",
+  "source": "https://yunviacard.com/en/tools/travel-esim-finder",
+  "sourceZh": "https://yunviacard.com/tools/travel-esim-finder",
+  "complianceNotice": "Public travel eSIM, physical SIM hardware compatibility, and local-currency FX reference dataset (MIT). YunviaCard does not sell SIM hardware or offer SMS relay services.",
+  "destinations": [
+    {
+      "id": "jp",
+      "nameEn": "Japan (Tokyo / Osaka / Hokkaido)",
+      "nameZh": "日本（东京 / 大阪 / 北海道）",
+      "localCurrency": "JPY",
+      "nativeCarriers": ["NTT Docomo", "SoftBank", "KDDI au"],
+      "realNameRule": "No complex passport eKYC for short-term tourist data eSIM/SIM.",
+      "chinaDualSimPhoneNote": "Mainland China dual-SIM iPhones and most CN-ROM Android phones lack eSIM hardware; use airport-pickup or mailed physical SIM cards instead of eSIM-only QR plans.",
+      "indicativeDataUsd": { "days5": 6, "days15": 11, "days30": 18 },
+      "paymentTip": "Always choose JPY at POS terminals (reject DCC) and pay via a mid-market multi-currency card to avoid 3%-5% retail FX spreads.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/japan-esim-physical-sim-wise-card-2027-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/japan-esim-physical-sim-wise-card-2027-guide"
+    },
+    {
+      "id": "hk",
+      "nameEn": "Hong Kong & Macau (Greater Bay)",
+      "nameZh": "中国香港 / 澳门（大湾区）",
+      "localCurrency": "HKD",
+      "nativeCarriers": ["3HK (Hutchison)", "HKT CSL", "CMHK"],
+      "realNameRule": "Local HK SIMs require mandatory OFCA passport/travel-permit real-name registration (~5 mins); international roaming eSIMs often skip local KYC.",
+      "chinaDualSimPhoneNote": "Physical-SIM-only phones can pick up physical HK/Macau SIMs at airports or border crossings; unlocked eSIM devices activate in ~3 minutes.",
+      "indicativeDataUsd": { "days5": 4.5, "days15": 9, "days30": 15 },
+      "paymentTip": "Hold HKD directly and tap Apple Pay across MTR, dining, and retail at 0% same-currency FX.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/hk-3hk-clubsim-esim-passport-realname-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/hk-3hk-clubsim-esim-passport-realname-guide"
+    },
+    {
+      "id": "sg",
+      "nameEn": "Singapore & Malaysia",
+      "nameZh": "新加坡 / 马来西亚（新马免签游）",
+      "localCurrency": "SGD / MYR",
+      "nativeCarriers": ["Singtel", "StarHub", "M1", "Maxis", "CelcomDigi"],
+      "realNameRule": "Local Singtel/StarHub tourist SIMs require passport scan at Changi pickup; international roaming eSIMs connect on arrival.",
+      "chinaDualSimPhoneNote": "Pre-book Changi Airport 24h counter pickup for Singtel/StarHub physical SIMs (commonly includes SG+MY dual-country roaming).",
+      "indicativeDataUsd": { "days5": 5, "days15": 10, "days30": 17 },
+      "paymentTip": "Singapore MRT SimplyGo and Grab accept contactless Visa/Mastercard directly; pay in SGD with a multi-currency debit card to avoid ~3% FX markups.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/singapore-malaysia-esim-sim-card-payment-2027-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/singapore-malaysia-esim-sim-card-payment-2027-guide"
+    },
+    {
+      "id": "eu",
+      "nameEn": "UK & Europe (40+ Countries Multi-Region)",
+      "nameZh": "英国 / 欧洲 30+ 国（英法德意瑞跨国游）",
+      "localCurrency": "EUR / GBP / CHF",
+      "nativeCarriers": ["Vodafone", "Orange", "O2", "EE", "Swisscom"],
+      "realNameRule": "Instant QR activation for regional travel eSIMs; explicitly verify whether non-EU countries (UK, Switzerland, Norway) are included.",
+      "chinaDualSimPhoneNote": "Order a multi-country Europe + UK physical roaming SIM before departure rather than paying steep airport kiosk rates.",
+      "indicativeDataUsd": { "days5": 6, "days15": 13, "days30": 22 },
+      "paymentTip": "Cross-border itineraries spanning EUR, GBP, and CHF save 3%-6% by holding local balances and declining POS Dynamic Currency Conversion (DCC).",
+      "guideUrlEn": "https://yunviacard.com/en/guides/uk-europe-30-countries-esim-wise-card-2027-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/uk-europe-30-countries-esim-wise-card-2027-guide"
+    },
+    {
+      "id": "kr",
+      "nameEn": "South Korea (Seoul / Jeju / Busan)",
+      "nameZh": "韩国（首尔 / 济州岛 / 釜山）",
+      "localCurrency": "KRW",
+      "nativeCarriers": ["SK Telecom (SKT)", "KT Olleh", "LG U+"],
+      "realNameRule": "Voice/010-number Korean SIMs require passport verification at Incheon/Gimpo; data-only eSIMs skip counter queues.",
+      "chinaDualSimPhoneNote": "Pre-book SKT or KT Incheon Airport pickup physical SIMs (optionally bundled with T-money transit or incoming voice/SMS for restaurant waitlists).",
+      "indicativeDataUsd": { "days5": 6, "days15": 14, "days30": 24 },
+      "paymentTip": "Seoul retail, cafes, and taxis are nearly cashless; pay in KRW at mid-market rates to eliminate 2%-3.5% foreign-card spreads.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/korea-taiwan-travel-sim-esim-realname-2027-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/korea-taiwan-travel-sim-esim-realname-2027-guide"
+    },
+    {
+      "id": "tw",
+      "nameEn": "Taiwan (Taipei / Kaohsiung / Hualien)",
+      "nameZh": "中国台湾（台北 / 高雄 / 花莲）",
+      "localCurrency": "TWD",
+      "nativeCarriers": ["Chunghwa Telecom", "Taiwan Mobile", "FarEasTone"],
+      "realNameRule": "Local airport prepaid SIMs require dual-ID/passport registration; international roaming travel eSIMs activate instantly.",
+      "chinaDualSimPhoneNote": "Pre-book Taoyuan/Songshan Airport Chunghwa Telecom unlimited physical SIM pickup to cut counter queue time.",
+      "indicativeDataUsd": { "days5": 5.5, "days15": 11, "days30": 19 },
+      "paymentTip": "Use contactless card/Apple Pay for malls, HSR, and dining while keeping modest TWD cash for night markets.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/korea-taiwan-travel-sim-esim-realname-2027-guide",
+      "guideUrlZh": "https://yunviacard.com/guides/korea-taiwan-travel-sim-esim-realname-2027-guide"
+    },
+    {
+      "id": "th",
+      "nameEn": "Thailand (Bangkok / Phuket / Chiang Mai)",
+      "nameZh": "泰国（曼谷 / 普吉 / 清迈）",
+      "localCurrency": "THB",
+      "nativeCarriers": ["AIS", "TrueMove H", "dtac"],
+      "realNameRule": "AIS / dtac Happy Tourist packs activate via quick online passport eKYC or 2-minute Suvarnabhumi airport counter registration.",
+      "chinaDualSimPhoneNote": "Pre-booking dtac Happy Tourist or AIS physical SIM pickup is frequently 30%-50% cheaper than walk-up airport booths.",
+      "indicativeDataUsd": { "days5": 4.5, "days15": 9.9, "days30": 16 },
+      "paymentTip": "Thai ATMs commonly charge ~220 THB per foreign withdrawal; pay Grab, hotels, and malls by card in THB to reduce frequent small ATM fees.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/wise-personal-vs-credit-card-overseas-travel-2027",
+      "guideUrlZh": "https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027"
+    },
+    {
+      "id": "us",
+      "nameEn": "United States (NYC / LA / SF / Vegas)",
+      "nameZh": "美国（纽约 / 洛杉矶 / 旧金山 / 拉斯维加斯）",
+      "localCurrency": "USD",
+      "nativeCarriers": ["T-Mobile", "AT&T", "Verizon"],
+      "realNameRule": "Short-term travel data eSIMs require no KYC; travelers wanting a permanent US +1 mobile line can activate Tello Mobile while physically on US towers.",
+      "chinaDualSimPhoneNote": "Physical-SIM-only phones can order T-Mobile/AT&T physical tourist SIMs before flight; unlocked eSIM phones activate instantly upon arrival.",
+      "indicativeDataUsd": { "days5": 6, "days15": 14, "days30": 26 },
+      "paymentTip": "Pay USD dining, rideshare, and retail at 0% USD FX while reserving a credit card for refundable hotel/car-rental deposits.",
+      "guideUrlEn": "https://yunviacard.com/en/guides/us-tello-vs-ultra-paygo-china-activation-truth-2026",
+      "guideUrlZh": "https://yunviacard.com/guides/us-tello-vs-ultra-paygo-china-activation-truth-2026"
+    }
+  ]
+}

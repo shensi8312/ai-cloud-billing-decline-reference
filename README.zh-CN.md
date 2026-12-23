@@ -8,6 +8,7 @@
 
 ## 免登录免费在线实用工具（中英双语）
 
+- **2027 出境旅游 eSIM 与实体电话卡 10 秒推荐器（日/港/新马/英欧/韩/台/泰/美 8 大目的地，区分国行双卡机 vs 海外 eSIM 机）**：https://yunviacard.com/tools/travel-esim-finder
 - **2027 ChatGPT Plus / Claude / 美区 App 充值省钱比价器（Wise 个人卡 vs Roogoo + OKX L2 vs 礼品卡/代充实算）**：https://yunviacard.com/tools/subscription-savings-calculator
 - **IBAN（ISO 13616 Mod-97）/ SWIFT-BIC / 美国 ABA Routing 离线校验与港新美英欧银行速查**：https://yunviacard.com/tools/iban-swift-validator
 - **Stripe 与 PayPal 跨境收款手续费正向/反向计算器（对比 Airwallex / Wise Business 净到手）**：https://yunviacard.com/tools/stripe-fee-calculator
@@ -28,6 +29,11 @@
 
 ## 2026–2027 重点深度实操指南
 
+- **2027 元旦/春节出境游电话卡 + 0 汇损刷卡专题（国行机与 eSIM 机双路径）**：
+  - [2027 日本旅游 eSIM 与实体 SIM 卡攻略：Docomo/SoftBank 选卡、国行 iPhone 避坑与日元 0 汇损刷卡](https://yunviacard.com/guides/japan-esim-physical-sim-wise-card-2027-guide)
+  - [2027 新加坡/马来西亚免签游电话卡与支付攻略：樟宜机场 Singtel/eSIM + SimplyGo 地铁/Grab 零汇损](https://yunviacard.com/guides/singapore-malaysia-esim-sim-card-payment-2027-guide)
+  - [2027 英国与欧洲 30+ 国跨国漫游 eSIM 指南：覆盖瑞士/英国防断网 + 欧/英/瑞三币种刷卡防 DCC 宰客](https://yunviacard.com/guides/uk-europe-30-countries-esim-wise-card-2027-guide)
+  - [2027 韩国与台湾自由行电话卡/eSIM 实名攻略：仁川/桃园机场取卡对比、T-money 与无现金刷卡指南](https://yunviacard.com/guides/korea-taiwan-travel-sim-esim-realname-2027-guide)
 - **2027 个人 AI / 留学 / 美区消费省钱图解**：
   - [2027 美区 Apple ID 注册与免税州账单地址图解教程（俄勒冈 OR / 特拉华 DE 零税防封版）](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide)
   - [2027 ChatGPT Plus / Claude Pro / Cursor 怎么付最省钱？（5 大渠道全年实算对比）](https://yunviacard.com/guides/chatgpt-claude-subscription-cheapest-payment-2027)
@@ -56,6 +62,7 @@
 | [`data/decline-codes.json`](./data/decline-codes.json) | 16 | Stripe / ISO 8583 / OpenAI / Meta Ads 高频拒付码、拦截层与防封重试判定 |
 | [`data/merchant-matrix.json`](./data/merchant-matrix.json) | 16 | 16 大海外商户的支付网关、预付卡容忍度、AVS/3DS 严苛度与预授权缓冲 |
 | [`data/overseas-sim-2026-matrix.json`](./data/overseas-sim-2026-matrix.json) | 6 | 2026 海外原生移动号（giffgaff / 3HK / ClubSIM / Ultra PayGo / Tello）与企业 VoIP（Quo）线路类型与激活红线 |
+| [`data/travel-esim-destinations-2027.json`](./data/travel-esim-destinations-2027.json) | 8 | 2027 元旦/春节 8 大热门出境目的地（日/港/新马/英欧/韩/台/泰/美）原生运营商、国行机硬件避坑、实名新规与当地币种 0 汇损刷卡建议 |
 | [`data/corporate-card-fx-comparison-2026.json`](./data/corporate-card-fx-comparison-2026.json) | 4 | A 级持牌企业卡（Airwallex / Wise Business / Revolut Business / Payoneer）牌照与外币费率对比 |
 | [`data/us-tax-free-states-zip-reference.json`](./data/us-tax-free-states-zip-reference.json) | 5 | 美国 5 大免税州标准邮编区间与前导零（如 NH `03101`）AVS 校验注意事项 |
 | [`data/stablecoin-networks.json`](./data/stablecoin-networks.json) | 7 | 7 条主流稳定币网络（Base / Arbitrum / Polygon / BSC / Solana / TRC20 / ERC20）参考链费与到账速度 |

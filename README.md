@@ -12,6 +12,7 @@ Open-source, machine-readable reference datasets and FinOps troubleshooting chec
 Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
 > **Interactive No-Signup Web Utilities (Free):**
+> - [2027 Outbound Travel eSIM & Physical SIM Finder (8 Destinations: JP / HK / SG-MY / UK-EU / KR / TW / TH / US, China Dual-SIM vs eSIM Check)](https://yunviacard.com/en/tools/travel-esim-finder) ([中文版](https://yunviacard.com/tools/travel-esim-finder))
 > - [2027 AI & US App Subscription Savings Calculator (Wise Personal vs Roogoo + OKX L2 vs Gift Cards & Resellers)](https://yunviacard.com/en/tools/subscription-savings-calculator) ([中文版](https://yunviacard.com/tools/subscription-savings-calculator))
 > - [IBAN Mod-97, SWIFT/BIC & US ABA Routing Validator (HK/SG/US/UK/EU Bank Directory)](https://yunviacard.com/en/tools/iban-swift-validator) ([中文版](https://yunviacard.com/tools/iban-swift-validator))
 > - [Stripe & PayPal Cross-Border Payout Fee Calculator (Forward & Reverse vs Wise / Airwallex)](https://yunviacard.com/en/tools/stripe-fee-calculator) ([中文版](https://yunviacard.com/tools/stripe-fee-calculator))
@@ -39,7 +40,8 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 | [`data/stablecoin-networks.json`](./data/stablecoin-networks.json) | 7 | Indicative withdrawal fees and settlement speed across Base, Arbitrum One, Polygon PoS, BSC (BEP20), Solana, TRON (TRC20), and Ethereum (ERC20). |
 | [`data/us-tax-free-states-zip-reference.json`](./data/us-tax-free-states-zip-reference.json) | 5 | Reference matrix of the 5 US zero-sales-tax states (`OR`, `DE`, `MT`, `NH`, `AK`), ZIP prefix ranges, leading-zero AVS pitfalls (`03101`), and SaaS checkout notes. |
 | [`data/corporate-card-fx-comparison-2026.json`](./data/corporate-card-fx-comparison-2026.json) | 4 | Grade-A regulated corporate virtual card comparison covering Airwallex (HK/SG/AU/UK/US), Wise Business, Revolut Business, and Payoneer across licenses, FX spreads, and multi-card controls. |
-| [`data/overseas-sim-2026-matrix.json`](./data/overseas-sim-2026-matrix.json) | 5 | 2026 carrier SMS SIM/eSIM comparison covering giffgaff UK, 3HK DIY, ClubSIM HK, Ultra Mobile PayGo US, and Tello US (including Tello's 2026 US-tower first activation requirement). |
+| [`data/overseas-sim-2026-matrix.json`](./data/overseas-sim-2026-matrix.json) | 6 | 2026 carrier SMS SIM/eSIM & business VoIP comparison covering giffgaff UK, 3HK DIY, ClubSIM HK, Ultra Mobile PayGo US, Tello US, and Quo. |
+| [`data/travel-esim-destinations-2027.json`](./data/travel-esim-destinations-2027.json) | 8 | 2027 outbound travel eSIM & physical SIM destination matrix (Japan, HK/Macau, SG/MY, UK/Europe 40+, Korea, Taiwan, Thailand, US) with native carriers, China dual-SIM phone rules, real-name requirements, and zero-FX payment tips. |
 
 ---
 
@@ -93,6 +95,10 @@ Coding agents (Cursor, Claude Code, custom scripts) and auto-recharging APIs can
 4. **Destroy Sub-Card Instead of Reissuing Main Card:** Permanently closing a dedicated single-vendor virtual sub-card defeats Automatic Account Updater cleanly.
 
 Full deep-dive playbooks:
+- [2027 Japan Travel eSIM & Physical SIM + Zero-FX Card Guide (Docomo/SoftBank, China iPhone Guide & Rejecting DCC) (EN)](https://yunviacard.com/en/guides/japan-esim-physical-sim-wise-card-2027-guide) · [中文版](https://yunviacard.com/guides/japan-esim-physical-sim-wise-card-2027-guide)
+- [2027 Singapore & Malaysia Travel eSIM/SIM + SimplyGo & Grab Zero-FX Payment Guide (EN)](https://yunviacard.com/en/guides/singapore-malaysia-esim-sim-card-payment-2027-guide) · [中文版](https://yunviacard.com/guides/singapore-malaysia-esim-sim-card-payment-2027-guide)
+- [2027 UK & Europe 30+ Countries Multi-Region eSIM + EUR/GBP/CHF Zero-FX Card Guide (EN)](https://yunviacard.com/en/guides/uk-europe-30-countries-esim-wise-card-2027-guide) · [中文版](https://yunviacard.com/guides/uk-europe-30-countries-esim-wise-card-2027-guide)
+- [2027 South Korea & Taiwan Travel SIM/eSIM Real-Name, T-money & Cashless Payment Guide (EN)](https://yunviacard.com/en/guides/korea-taiwan-travel-sim-esim-realname-2027-guide) · [中文版](https://yunviacard.com/guides/korea-taiwan-travel-sim-esim-realname-2027-guide)
 - [2027 US Apple ID Tax-Free Billing Address & Setup Guide (OR/DE 0% Tax, Zero-Ban Rules) (EN)](https://yunviacard.com/en/guides/us-apple-id-tax-free-address-2027-guide) · [中文版](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide)
 - [2027 Cheapest Way to Pay for ChatGPT Plus, Claude Pro & Cursor (5-Channel Math) (EN)](https://yunviacard.com/en/guides/chatgpt-claude-subscription-cheapest-payment-2027) · [中文版](https://yunviacard.com/guides/chatgpt-claude-subscription-cheapest-payment-2027)
 - [2027 Wise Personal Card vs Domestic Credit Cards for Overseas Travel & Study Abroad (EN)](https://yunviacard.com/en/guides/wise-personal-vs-credit-card-overseas-travel-2027) · [中文版](https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027)
