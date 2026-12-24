@@ -1,0 +1,47 @@
+{
+  "name": "checkout-billing-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript toolkit for client-side IIN/BIN prefix trie lookup, Luhn Mod-10, ISO 13616 IBAN Mod-97, US ABA routing, ISO 9362 SWIFT/BIC, Stripe/AI decline retry policies, US 0% tax ZIP validation, and stateless Cloudflare Edge timezone scoring.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "payments",
+    "stripe",
+    "bin-lookup",
+    "iin",
+    "luhn",
+    "iban",
+    "swift",
+    "aba",
+    "finops",
+    "cloudflare",
+    "checkout",
+    "typescript"
+  ],
+  "homepage": "https://yunviacard.com/en/tools/decline-decoder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shensi8312/ai-cloud-billing-decline-reference.git",
+    "directory": "packages/checkout-billing-guard"
+  },
+  "bugs": {
+    "url": "https://github.com/shensi8312/ai-cloud-billing-decline-reference/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "sideEffects": false
+}

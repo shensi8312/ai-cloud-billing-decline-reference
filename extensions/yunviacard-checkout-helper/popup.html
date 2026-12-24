@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YunviaCard Checkout Helper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="YunviaCard" width="24" height="24" />
+      <div>
+        <div class="brand-title">YunviaCard Helper</div>
+        <div class="brand-sub" id="hdr-sub">100% Offline · Zero Data Collected</div>
+      </div>
+    </div>
+    <button type="button" class="lang-btn" id="lang-toggle">中文</button>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="zip" id="tab-zip">0% Tax ZIP</button>
+    <button type="button" class="tab" data-tab="bin" id="tab-bin">BIN Lookup</button>
+    <button type="button" class="tab" data-tab="decline" id="tab-decline">Decline Fix</button>
+  </nav>
+
+  <main class="body">
+    <section class="panel active" id="panel-zip">
+      <div class="row">
+        <label class="lbl" for="state-select" id="lbl-state">US 0% Sales-Tax State</label>
+        <div class="inline">
+          <select id="state-select">
+            <option value="OR">Oregon (OR · 0% Tax)</option>
+            <option value="DE">Delaware (DE · 0% Tax)</option>
+            <option value="MT">Montana (MT · 0% Tax)</option>
+            <option value="NH">New Hampshire (NH · 0% Tax)</option>
+            <option value="AK">Alaska (AK · 0% State Tax)</option>
+          </select>
+          <button type="button" class="btn btn-primary" id="btn-gen-zip">Refresh</button>
+        </div>
+      </div>
+      <div class="kv-list" id="zip-fields"></div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btn-copy-all">Copy Full Format</button>
+        <a class="btn btn-ghost" id="link-addr-web" href="https://yunviacard.com/en/tools/address-generator" target="_blank" rel="noopener noreferrer">Full 7-Country Tool →</a>
+      </div>
+      <p class="disclaimer" id="zip-disclaimer">
+        Format reference for AVS &amp; QA testing only. Never use generated addresses to falsify KYC or bank residency.
+      </p>
+    </section>
+
+    <section class="panel" id="panel-bin">
+      <label class="lbl" for="bin-input" id="lbl-bin">Enter First 6–8 Digits Only (Never Full Card)</label>
+      <div class="inline">
+        <input id="bin-input" type="text" inputmode="numeric" maxlength="19" placeholder="e.g. 531993, 485997, 223367" />
+        <button type="button" class="btn btn-primary" id="btn-check-bin">Check</button>
+      </div>
+      <div class="chips">
+        <button type="button" class="chip" data-bin-sample="531993">531993</button>
+        <button type="button" class="chip" data-bin-sample="424242">424242</button>
+        <button type="button" class="chip" data-bin-sample="223367">223367</button>
+        <button type="button" class="chip" data-bin-sample="485997">485997</button>
+      </div>
+      <div class="card-box" id="bin-output"></div>
+      <div class="actions">
+        <a class="btn btn-ghost" id="link-bin-web" href="https://yunviacard.com/en/tools/bin-lookup" target="_blank" rel="noopener noreferrer">Open Full Web BIN Tool →</a>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-decline">
+      <label class="lbl" for="dec-input" id="lbl-dec">Search Stripe / OpenAI / Claude / Cloud Error</label>
+      <input id="dec-input" type="text" placeholder="e.g. prepaid, do_not_honor, 3DS, incorrect_zip..." />
+      <div class="chips" id="dec-chips">
+        <button type="button" class="chip" data-dec-q="prepaid_not_accepted">prepaid_not_accepted</button>
+        <button type="button" class="chip" data-dec-q="card_not_supported">card_not_supported</button>
+        <button type="button" class="chip" data-dec-q="do_not_honor">do_not_honor</button>
+        <button type="button" class="chip" data-dec-q="authentication_required">3DS failed</button>
+        <button type="button" class="chip" data-dec-q="incorrect_zip">incorrect_zip</button>
+        <button type="button" class="chip" data-dec-q="insufficient_funds">insufficient_funds</button>
+      </div>
+      <div class="dec-list" id="dec-list"></div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <a id="link-chatgpt-guide" href="https://yunviacard.com/en/guides/how-to-pay-chatgpt-plus-claude-cursor-2027-guide" target="_blank" rel="noopener noreferrer">2027 AI Pay Guide</a>
+    <span>·</span>
+    <a id="link-esim-finder" href="https://yunviacard.com/en/tools/travel-esim-finder" target="_blank" rel="noopener noreferrer">Travel eSIM Finder</a>
+    <span>·</span>
+    <a id="link-decline-web" href="https://yunviacard.com/en/tools/decline-decoder" target="_blank" rel="noopener noreferrer">16-Code Decoder</a>
+  </footer>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

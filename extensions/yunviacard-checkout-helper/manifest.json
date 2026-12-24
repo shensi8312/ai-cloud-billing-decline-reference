@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "YunviaCard Checkout Helper — US Tax-Free ZIP, BIN & Decline Fix",
+  "short_name": "YunviaCard Helper",
+  "version": "1.0.0",
+  "description": "100% offline, zero-permission utility for US 0% sales-tax ZIP formats (OR/DE/MT/NH/AK), local 6/8-digit BIN lookup, and Stripe/AI card decline fixes.",
+  "homepage_url": "https://yunviacard.com/en/tools/address-generator",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "YunviaCard Checkout Helper",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": []
+}

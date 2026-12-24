@@ -56,6 +56,20 @@
 
 ---
 
+## MIT 开源开发者工具资产
+
+### 1. `checkout-billing-guard` — 零依赖 TypeScript 支付前置校验库（[`packages/checkout-billing-guard/`](./packages/checkout-billing-guard/)）
+
+- **导出能力**：`BinPrefixTrie`（6/8 位 ISO/IEC 7812 前缀树查询 + 自动拦截 12 位以上完整卡号）、`isValidLuhn`、`detectCardNetwork`（含万事达 `2221–2720` 二系卡）、`validateIban`（ISO 13616 Mod-97）、`validateUsAbaRouting`、`validateSwiftBic`（ISO 9362）、`classifyDeclineCode`（防 24 小时风控锁死重试判定）、`computeRetryBackoffMs`、`validateUsTaxFreeZip`（美国 5 大免税州邮编校验）、`readCloudflareEdgeSignals` 与 `scoreCheckoutEnvironment`。
+- **零外部依赖**，原生 ESM + 完整 TypeScript 类型声明，查看文档：[`packages/checkout-billing-guard/README.md`](./packages/checkout-billing-guard/README.md)。
+
+### 2. YunviaCard Checkout Helper — 零权限纯离线 Chrome 扩展（Manifest V3，[`extensions/yunviacard-checkout-helper/`](./extensions/yunviacard-checkout-helper/)）
+
+- **零权限（`"permissions": []`）、零外网请求、零追踪、中英双语**：内置美国 5 大免税州邮编格式一键复制（重点标注 NH 前导零 `03101`）、纯本地 6/8 位 BIN 查询（自动拒绝 12 位以上完整卡号）及 Stripe/AI 报错防封诊断。
+- 开发者模式试用：浏览器打开 `chrome://extensions` → 开启开发者模式 → 加载已解压的扩展程序 → 选择 [`extensions/yunviacard-checkout-helper`](./extensions/yunviacard-checkout-helper/) 目录。
+
+---
+
 ## 包含的 MIT 开源数据集（`/data`）
 
 | 文件 | 条目数 | 内容说明 |

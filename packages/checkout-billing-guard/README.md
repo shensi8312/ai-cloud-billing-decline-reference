@@ -1,0 +1,51 @@
+# checkout-billing-guard
+
+Zero-dependency TypeScript toolkit for SaaS & cross-border checkout pre-flight validation, built and maintained by [YunviaCard](https://yunviacard.com/en/).
+
+## Features
+
+- **Card IIN/BIN Prefix Trie (`BinPrefixTrie`)**: 6-digit and 8-digit ISO/IEC 7812 longest-prefix lookup with built-in **PAN safety guard** (rejects 12+ digit card numbers by default).
+- **Luhn Mod-10 & Network Detection**: Supports Visa, Mastercard (including `2221–2720` 2-series), Amex, Discover, JCB, and UnionPay.
+- **Bank Rail Validators**: ISO 13616 **IBAN Mod-97**, 9-digit **US ABA Routing** (`3-7-1` checksum), and ISO 9362 **SWIFT/BIC** parser.
+- **Gateway Decline Retry State Machine**: Classifies Stripe & ISO 8583 decline codes (`prepaid_not_accepted`, `do_not_honor`, `authentication_required`, `incorrect_zip`, `insufficient_funds`) into `stop_switch`, `action_required`, or `retry_backoff` to avoid 24h velocity lockouts.
+- **US 0% Sales-Tax State ZIP Validator**: Verifies 5-digit USPS ranges for `OR`, `DE`, `MT`, `NH` (catching stripped leading zeros), and `AK`.
+- **Stateless Cloudflare Edge Coherence Scorer**: Compares `CF-IPCountry` / `CF-Ray` against browser IANA timezone & `navigator.webdriver` with zero PII storage.
+
+## Install
+
+```bash
+npm install checkout-billing-guard
+```
+
+## Quick Example
+
+```ts
+import {
+  BinPrefixTrie,
+  classifyDeclineCode,
+  validateIban,
+  validateUsTaxFreeZip,
+} from "checkout-billing-guard";
+
+const trie = new BinPrefixTrie();
+console.log(trie.lookup("531993"));
+// => { prefix: "531993", network: "mastercard", matched: { ... } }
+
+console.log(classifyDeclineCode("prepaid_not_accepted"));
+// => { code: "prepaid_not_accepted", policy: "stop_switch", maxSafeRetries: 0, ... }
+
+console.log(validateIban("GB29 NWBK 6016 1331 9268 19").valid); // true
+console.log(validateUsTaxFreeZip("OR", "97205").valid); // true
+```
+
+## Live Free Web Tools (Zero Login, Browser-Local)
+
+- [6/8-Digit BIN Lookup](https://yunviacard.com/en/tools/bin-lookup)
+- [Stripe & AI Card Decline Code Decoder](https://yunviacard.com/en/tools/decline-decoder)
+- [IBAN, SWIFT/BIC & US ABA Validator](https://yunviacard.com/en/tools/iban-swift-validator)
+- [US 0% Sales-Tax Billing Address Format Tool](https://yunviacard.com/en/tools/address-generator)
+- [Stateless Payment Environment Checker](https://yunviacard.com/en/tools/payment-env-check)
+
+## License
+
+MIT

@@ -31,6 +31,22 @@ Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilin
 
 ---
 
+## Open-Source Developer Assets (MIT)
+
+### 1. `checkout-billing-guard` — Zero-Dependency TypeScript Package ([`packages/checkout-billing-guard/`](./packages/checkout-billing-guard/))
+
+- **Exports**: `BinPrefixTrie` (6/8-digit ISO/IEC 7812 longest-prefix lookup + 12+ digit PAN safety guard), `isValidLuhn`, `detectCardNetwork` (incl. Mastercard `2221–2720`), `validateIban` (ISO 13616 Mod-97), `validateUsAbaRouting`, `validateSwiftBic` (ISO 9362), `classifyDeclineCode`, `computeRetryBackoffMs`, `validateUsTaxFreeZip` (`OR`/`DE`/`MT`/`NH`/`AK`), `readCloudflareEdgeSignals`, and `scoreCheckoutEnvironment`.
+- **Zero runtime dependencies**, native ESM + TypeScript `.d.ts` declarations, Node `>=20`.
+- Full API docs: [`packages/checkout-billing-guard/README.md`](./packages/checkout-billing-guard/README.md) · Interactive web tools: [BIN Lookup](https://yunviacard.com/en/tools/bin-lookup) · [Decline Decoder](https://yunviacard.com/en/tools/decline-decoder) · [IBAN/SWIFT Validator](https://yunviacard.com/en/tools/iban-swift-validator).
+
+### 2. YunviaCard Checkout Helper — Zero-Permission MV3 Chrome Extension ([`extensions/yunviacard-checkout-helper/`](./extensions/yunviacard-checkout-helper/))
+
+- **100% offline, zero Chrome permissions (`"permissions": []`)**, zero network calls, zero tracking, bilingual EN/ZH popup UI.
+- Includes one-click US 0% sales-tax ZIP format presets (`OR`/`DE`/`MT`/`NH`/`AK`, highlighting NH leading-zero `03101`), local 6/8-digit BIN lookup (blocking 12+ digit full PANs), and instant Stripe/AI decline-code verdicts.
+- Load unpacked in Chrome via `chrome://extensions` → **Developer mode** → **Load unpacked** → select [`extensions/yunviacard-checkout-helper`](./extensions/yunviacard-checkout-helper/).
+
+---
+
 ## Included Open Datasets (`/data`)
 
 | File | Records | Description |
