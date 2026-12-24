@@ -89,3 +89,25 @@
 
 - **10 条 AI / 云服务精确报错原文排障专页**：[card_not_supported](https://yunviacard.com/guides/fix-your-card-does-not-support-this-type-of-purchase-chatgpt-2027) · [prepaid_not_accepted](https://yunviacard.com/guides/fix-prepaid-not-accepted-openai-api-aws-gcp-2027) · [do_not_honor (05)](https://yunviacard.com/guides/fix-stripe-do-not-honor-05-card-declined-2027) · [generic_decline](https://yunviacard.com/guides/fix-your-card-was-declined-chatgpt-plus-2027) · [authentication_required (3DS)](https://yunviacard.com/guides/fix-we-are-unable-to-authenticate-payment-method-claude-2027) · [incorrect_zip (AVS)](https://yunviacard.com/guides/fix-incorrect-zip-avs-mismatch-stripe-apple-id-2027) · [insufficient_funds (51)](https://yunviacard.com/guides/fix-insufficient-funds-51-auth-hold-buffer-2027) · [fraudulent / velocity](https://yunviacard.com/guides/fix-stripe-fraudulent-high-risk-velocity-lock-2027) · [Cursor / Copilot](https://yunviacard.com/guides/fix-cursor-pro-github-copilot-card-declined-2027) · [Cloud $1 Verify Fail](https://yunviacard.com/guides/fix-aws-gcp-oracle-cloud-card-verification-failed-2027)
 - **12 国新增 2027 出境 eSIM + Wise 0 汇损专页**：[泰国](https://yunviacard.com/guides/thailand-esim-tourist-sim-wise-card-2027-guide) · [美国](https://yunviacard.com/guides/usa-esim-travel-sim-wise-card-2027-guide) · [香港与澳门](https://yunviacard.com/guides/hong-kong-macau-travel-esim-sim-card-2027-guide) · [澳大利亚](https://yunviacard.com/guides/australia-esim-travel-sim-wise-card-2027-guide) · [加拿大](https://yunviacard.com/guides/canada-esim-travel-sim-wise-card-2027-guide) · [法国与巴黎](https://yunviacard.com/guides/france-paris-esim-travel-sim-wise-card-2027-guide) · [德国](https://yunviacard.com/guides/germany-esim-travel-sim-wise-card-2027-guide) · [意大利](https://yunviacard.com/guides/italy-esim-travel-sim-wise-card-2027-guide) · [瑞士](https://yunviacard.com/guides/switzerland-esim-non-eu-roaming-2027-guide) · [越南](https://yunviacard.com/guides/vietnam-esim-travel-sim-wise-card-2027-guide) · [巴厘岛与印尼](https://yunviacard.com/guides/bali-indonesia-esim-imei-registration-2027-guide) · [迪拜与阿联酋](https://yunviacard.com/guides/dubai-uae-esim-travel-sim-wise-card-2027-guide)
+
+---
+
+## 2027 官方实核「红框 UI 实操指引图」（零编造、全开源）
+
+所有菜单路径、开关名称与费率均对照 `giffgaff.com`、`support.apple.com`、`airalo.com`、`wise.com` 官方文档实核（结构化清单见 [`data/verified-ui-checklists-2027.json`](./data/verified-ui-checklists-2027.json)）：
+
+1. **出境旅游 eSIM：iPhone 起飞前装卡 + 飞机落地 3 开关防漫游费（必关「允许切换蜂窝数据」）**
+   - ![出境旅游 eSIM 红框实操图](./assets/diagrams/travel-esim-ui-ios-install-switch-zh.svg)
+   - 直达工具与攻略：[出境 eSIM 选卡器](https://yunviacard.com/tools/travel-esim-finder) · [日本攻略](https://yunviacard.com/guides/japan-esim-physical-sim-wise-card-2027-guide) · [泰国攻略](https://yunviacard.com/guides/thailand-esim-tourist-sim-wise-card-2027-guide) · [新马攻略](https://yunviacard.com/guides/singapore-malaysia-esim-sim-card-payment-2027-guide) · [英欧 42 国攻略](https://yunviacard.com/guides/uk-europe-30-countries-esim-wise-card-2027-guide)
+2. **海外刷卡机 / ATM 拒 DCC 红框图（永远选当地货币，立省 6%–13%）**
+   - ![海外 POS 机拒 DCC 红框图](./assets/diagrams/wise-ui-pos-reject-dcc-zh.svg)
+   - 直达攻略：[2027 出境旅游消费卡实测](https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027) · [Wise 个人多币种卡详情](https://yunviacard.com/cards/wise-personal)
+3. **英国 giffgaff 国内纯充 £10 激活 + 关死 20p/MB（£204.80/GB）漫游流量与 150 天保号**
+   - ![giffgaff 红框实操 1](./assets/diagrams/giffgaff-ui-step1-activate-credit-zh.svg)
+   - ![giffgaff 红框实操 2](./assets/diagrams/giffgaff-ui-step2-ios-disable-data-zh.svg)
+   - 直达攻略：[2027 英国 giffgaff 实体卡全图解](https://yunviacard.com/guides/giffgaff-uk-sim-china-activation-keep-alive-guide)
+4. **美区 Apple ID 官方改区 3 前置 + 俄勒冈 OR（97204）0% 州税账单照抄**
+   - ![美区 Apple ID 俄勒冈免税州红框图](./assets/diagrams/apple-id-ui-tax-free-billing-zh.svg)
+   - 直达工具与攻略：[2027 美区 Apple ID 免税州全图解](https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide) · [免费免税州地址生成器](https://yunviacard.com/tools/address-generator)
+
+> **Chrome 零权限扩展（`v1.0.0`）直接下载**：前往 [GitHub Releases](https://github.com/shensi8312/ai-cloud-billing-decline-reference/releases) 下载 `yunviacard-checkout-helper-v1.0.0.zip` 与 SHA-256 校验文件。

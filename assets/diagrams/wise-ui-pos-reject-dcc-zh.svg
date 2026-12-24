@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="海外刷卡机 / ATM 红框实操图：弹窗怎么点才不被 DCC 宰掉 6%–13%？">
+  <defs>
+    <linearGradient id="hdr-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="920" height="360" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <path d="M0 16 Q0 0 16 0 H904 Q920 0 920 16 V62 H0 Z" fill="url(#hdr-grad)"/>
+  <text x="24" y="29" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="16" font-weight="800">海外刷卡机 / ATM 红框实操图：弹窗怎么点才不被 DCC 宰掉 6%–13%？</text>
+  <text x="24" y="49" fill="#c7d2fe" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5" font-weight="500">按 Wise 官方防坑铁律还原真实刷卡机双按钮：无论去日/新/欧/英，永远点当地货币！</text>
+  <text x="896" y="38" text-anchor="end" fill="#a5b4fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700">YUNVIACARD VISUAL GUIDE</text>
+  
+  <!-- Left: Realistic POS / ATM Terminal Screen -->
+  <rect x="24" y="76" width="520" height="220" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="46" y="102" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">海外 POS 机 / ATM 真实弹窗  ·  选择扣款币种</text>
+  <text x="46" y="128" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="16" font-weight="800">本次消费 ¥15,000 日元（或 €100 欧元）选哪种结算？</text>
+
+  <!-- Left Button: TRAP (DCC) -->
+  <rect x="44" y="146" width="228" height="130" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="158" y="174" text-anchor="middle" fill="#fca5a5" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13.5" font-weight="800">✕ 千万别点这个！</text>
+  <text x="158" y="200" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14" font-weight="800">按人民币 CNY 结算</text>
+  <text x="158" y="222" text-anchor="middle" fill="#fecaca" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12">（With Conversion / DCC）</text>
+  <rect x="66" y="236" width="184" height="26" rx="8" fill="#dc2626"/>
+  <text x="158" y="253" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">暗藏 6%–13% 汇率宰客</text>
+
+  <!-- Right Button: CORRECT (Red Box 1) -->
+  <rect x="292" y="146" width="232" height="130" rx="12" fill="#064e3b" stroke="#dc2626" stroke-width="2.4" stroke-dasharray="6 4"/>
+  <circle cx="506" cy="162" r="13" fill="#dc2626"/>
+  <text x="506" y="166.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">1</text>
+  <text x="404" y="174" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13.5" font-weight="800">✓ 永远点这个！</text>
+  <text x="408" y="200" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14" font-weight="800">以当地货币结算</text>
+  <text x="408" y="222" text-anchor="middle" fill="#d1fae5" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12">（JPY / SGD / EUR / GBP）</text>
+  <rect x="314" y="236" width="188" height="26" rx="8" fill="#10b981"/>
+  <text x="408" y="253" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">0% DCC · 走卡真实汇率 ✓</text>
+
+  <!-- Right Side: Wise 3-Step Card -->
+  <rect x="564" y="76" width="332" height="220" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+  <circle cx="588" cy="102" r="13" fill="#059669"/>
+  <text x="588" y="106.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">2</text>
+  <text x="610" y="107" fill="#065f46" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="15.5" font-weight="800">搭配 Wise 个人卡 3 步零汇损</text>
+
+  <rect x="580" y="124" width="300" height="46" rx="9" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="594" y="144" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13" font-weight="800">① 提前按中间价换好当地币</text>
+  <text x="594" y="162" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5">40+ 币种实时中间价，仅约 0.4% 费</text>
+
+  <rect x="580" y="179" width="300" height="46" rx="9" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="594" y="199" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13" font-weight="800">② 绑 Apple Pay 刷地铁与餐厅</text>
+  <text x="594" y="217" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5">扣所持同币种余额 0% 货转费</text>
+
+  <rect x="580" y="234" width="300" height="46" rx="9" fill="#ffffff" stroke="#a7f3d0"/>
+  <text x="594" y="254" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13" font-weight="800">③ 线上订票用数字子卡防盗刷</text>
+  <text x="594" y="272" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5">遇异常 1 秒冻子卡，不影响主实体卡</text>
+
+  <rect x="24" y="308" width="872" height="36" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="40" y="330" fill="#065f46" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">ATM 取现提醒：  <tspan font-weight="500">欧洲尽量避开景区蓝黄色 Euronet ATM，优先找本地大行 ATM 并点「Decline / Without Conversion」。</tspan></text>
+</svg>

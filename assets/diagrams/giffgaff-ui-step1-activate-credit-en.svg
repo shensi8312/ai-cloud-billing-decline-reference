@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="giffgaff Red-Box Guide 1/2: Activate at giffgaff.com/activate (£10 PAYG Only)">
+  <defs>
+    <linearGradient id="hdr-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="920" height="360" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <path d="M0 16 Q0 0 16 0 H904 Q920 0 920 16 V62 H0 Z" fill="url(#hdr-grad)"/>
+  <text x="24" y="29" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="16" font-weight="800">giffgaff Red-Box Guide 1/2: Activate at giffgaff.com/activate (£10 PAYG Only)</text>
+  <text x="24" y="49" fill="#c7d2fe" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5" font-weight="500">Verified on giffgaff.com — skip UK monthly plans (invalid in China) and add £10 PAYG credit</text>
+  <text x="896" y="38" text-anchor="end" fill="#a5b4fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700">YUNVIACARD VISUAL GUIDE</text>
+  
+  <!-- Left Browser Frame: Activation Code & Skip Monthly Plan -->
+  <rect x="24" y="76" width="424" height="220" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <path d="M24 90 Q24 76 38 76 H434 Q448 76 448 90 V106 H24 Z" fill="#0f172a"/>
+  <circle cx="42" cy="91" r="4" fill="#ef4444"/><circle cx="56" cy="91" r="4" fill="#f59e0b"/><circle cx="70" cy="91" r="4" fill="#10b981"/>
+  <text x="88" y="95" fill="#e2e8f0" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">giffgaff.com/activate</text>
+
+  <!-- Red Box 1: 6-char code -->
+  <rect x="40" y="118" width="392" height="72" rx="10" fill="#fff5f5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="414" cy="134" r="13" fill="#dc2626"/>
+  <text x="414" y="138.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">1</text>
+  <text x="54" y="140" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14" font-weight="800">Enter 6-Character Activation Code</text>
+  <rect x="54" y="150" width="236" height="28" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="66" y="169" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13.5" font-weight="800">A B 3 C 9 X</text>
+  <text x="302" y="168" fill="#dc2626" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5" font-weight="700">On SIM card back</text>
+
+  <!-- Red Cross: Skip Monthly Plans -->
+  <rect x="40" y="202" width="392" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="54" y="226" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13.5" font-weight="800">✕ SKIP: Monthly Rolling / 18-Month Plans</text>
+  <text x="54" y="249" fill="#b91c1c" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5" font-weight="700">UK/EU only — DOES NOT work in Mainland China!</text>
+  <text x="54" y="270" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5">Scroll all the way to the bottom of the plan screen →</text>
+
+  <line x1="450" y1="186" x2="468" y2="186" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-err)"/>
+
+  <!-- Right Browser Frame: PAYG £10 Credit & Payment -->
+  <rect x="472" y="76" width="424" height="220" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <path d="M472 90 Q472 76 486 76 H882 Q896 76 896 90 V106 H472 Z" fill="#0f172a"/>
+  <text x="490" y="95" fill="#a7f3d0" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">Bottom of Plan Page · Pay As You Go</text>
+
+  <!-- Red Box 2: Pay as you go £10 -->
+  <rect x="488" y="118" width="392" height="76" rx="10" fill="#ecfdf5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="862" cy="134" r="13" fill="#dc2626"/>
+  <text x="862" y="138.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">2</text>
+  <text x="502" y="142" fill="#065f46" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14.5" font-weight="800">Select: Pay As You Go → Add £10 Credit</text>
+  <text x="502" y="164" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5" font-weight="600">£0 monthly fee · Balance never expires if active</text>
+  <text x="502" y="183" fill="#047857" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">Minimum activation credit = £10</text>
+
+  <!-- Red Box 3: Payment -->
+  <rect x="488" y="206" width="392" height="76" rx="10" fill="#fff5f5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="862" cy="222" r="13" fill="#dc2626"/>
+  <text x="862" y="226.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">3</text>
+  <text x="502" y="230" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14" font-weight="800">Pay £10 via Wise Personal (0% GBP FX)</text>
+  <text x="502" y="252" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5">Visa/Mastercard or PayPal · Avoids 3% bank FX &amp; 3DS blocks</text>
+  <text x="502" y="271" fill="#4f46e5" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">→ Your +44 number appears in 15–30 minutes</text>
+
+  <rect x="24" y="308" width="872" height="36" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+  <text x="40" y="330" fill="#065f46" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">VERIFIED CHINA RATES:  <tspan font-weight="500">Incoming SMS £0 (Free) · Outbound SMS 30p · Calls £1/min · Data 20p/MB (£204.80/GB — keep data OFF!).</tspan></text>
+</svg>

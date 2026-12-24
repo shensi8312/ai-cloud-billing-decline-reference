@@ -140,4 +140,26 @@ This repository contains educational payment-operations reference data only. Nev
 
 - **Exact AI & Cloud Decline Fix Guides (10 playbooks)**: [card_not_supported](https://yunviacard.com/en/guides/fix-your-card-does-not-support-this-type-of-purchase-chatgpt-2027) · [prepaid_not_accepted](https://yunviacard.com/en/guides/fix-prepaid-not-accepted-openai-api-aws-gcp-2027) · [do_not_honor (05)](https://yunviacard.com/en/guides/fix-stripe-do-not-honor-05-card-declined-2027) · [generic_decline](https://yunviacard.com/en/guides/fix-your-card-was-declined-chatgpt-plus-2027) · [authentication_required (3DS)](https://yunviacard.com/en/guides/fix-we-are-unable-to-authenticate-payment-method-claude-2027) · [incorrect_zip (AVS)](https://yunviacard.com/en/guides/fix-incorrect-zip-avs-mismatch-stripe-apple-id-2027) · [insufficient_funds (51)](https://yunviacard.com/en/guides/fix-insufficient-funds-51-auth-hold-buffer-2027) · [fraudulent / velocity](https://yunviacard.com/en/guides/fix-stripe-fraudulent-high-risk-velocity-lock-2027) · [Cursor / Copilot](https://yunviacard.com/en/guides/fix-cursor-pro-github-copilot-card-declined-2027) · [Cloud $1 Verify Fail](https://yunviacard.com/en/guides/fix-aws-gcp-oracle-cloud-card-verification-failed-2027)
 - **12 Additional Outbound Travel eSIM Country Guides (2027)**: [Thailand](https://yunviacard.com/en/guides/thailand-esim-tourist-sim-wise-card-2027-guide) · [USA](https://yunviacard.com/en/guides/usa-esim-travel-sim-wise-card-2027-guide) · [Hong Kong & Macau](https://yunviacard.com/en/guides/hong-kong-macau-travel-esim-sim-card-2027-guide) · [Australia](https://yunviacard.com/en/guides/australia-esim-travel-sim-wise-card-2027-guide) · [Canada](https://yunviacard.com/en/guides/canada-esim-travel-sim-wise-card-2027-guide) · [France & Paris](https://yunviacard.com/en/guides/france-paris-esim-travel-sim-wise-card-2027-guide) · [Germany](https://yunviacard.com/en/guides/germany-esim-travel-sim-wise-card-2027-guide) · [Italy](https://yunviacard.com/en/guides/italy-esim-travel-sim-wise-card-2027-guide) · [Switzerland](https://yunviacard.com/en/guides/switzerland-esim-non-eu-roaming-2027-guide) · [Vietnam](https://yunviacard.com/en/guides/vietnam-esim-travel-sim-wise-card-2027-guide) · [Bali & Indonesia](https://yunviacard.com/en/guides/bali-indonesia-esim-imei-registration-2027-guide) · [Dubai & UAE](https://yunviacard.com/en/guides/dubai-uae-esim-travel-sim-wise-card-2027-guide)
-- **Structured JSON datasets**: `data/exact-decline-error-playbooks-2027.json` & `data/global-travel-esim-2027-expansion.json`
+- **Structured JSON datasets**: `data/exact-decline-error-playbooks-2027.json`, `data/global-travel-esim-2027-expansion.json` & `data/verified-ui-checklists-2027.json`
+
+---
+
+## 2027 Fact-Verified Red-Box UI Walkthroughs (Official Docs Checked)
+
+Every UI toggle, button label, and roaming fee below is verified against official documentation (`giffgaff.com`, `support.apple.com`, `airalo.com`, `wise.com`) — zero fabricated menus:
+
+1. **Travel eSIM iPhone Pre-Flight Install & 3 Landing Anti-Roaming Switches (`Allow Cellular Data Switching: OFF`)**
+   - ![Travel eSIM iOS Red-Box Walkthrough](./assets/diagrams/travel-esim-ui-ios-install-switch-en.svg)
+   - Live interactive finder & 16 country guides: [Travel eSIM Finder](https://yunviacard.com/en/tools/travel-esim-finder) · [Japan](https://yunviacard.com/en/guides/japan-esim-physical-sim-wise-card-2027-guide) · [Thailand](https://yunviacard.com/en/guides/thailand-esim-tourist-sim-wise-card-2027-guide) · [Singapore & Malaysia](https://yunviacard.com/en/guides/singapore-malaysia-esim-sim-card-payment-2027-guide) · [UK & Europe 42 Countries](https://yunviacard.com/en/guides/uk-europe-30-countries-esim-wise-card-2027-guide)
+2. **Overseas POS / ATM Reject-DCC Rule (`Continue Without Conversion` — Save 6%–13%)**
+   - ![Wise POS Reject DCC Red-Box Walkthrough](./assets/diagrams/wise-ui-pos-reject-dcc-en.svg)
+   - Full guide & Wise card profile: [2027 Overseas Travel Card Showdown](https://yunviacard.com/en/guides/wise-personal-vs-credit-card-overseas-travel-2027) · [Wise Personal Card Review](https://yunviacard.com/en/cards/wise-personal)
+3. **UK giffgaff Physical SIM in China (£10 PAYG Only + Block £204.80/GB Roaming Data + 150-Day Keep-Alive)**
+   - ![giffgaff Step 1 Activate Credit](./assets/diagrams/giffgaff-ui-step1-activate-credit-en.svg)
+   - ![giffgaff Step 2 iOS Disable Data](./assets/diagrams/giffgaff-ui-step2-ios-disable-data-en.svg)
+   - Full guide: [giffgaff UK SIM in China (2027)](https://yunviacard.com/en/guides/giffgaff-uk-sim-china-activation-keep-alive-guide)
+4. **US Apple Account 0% Sales-Tax Oregon (OR 97204) Setup & 3 Official Prerequisites**
+   - ![US Apple ID Oregon Tax-Free Red-Box](./assets/diagrams/apple-id-ui-tax-free-billing-en.svg)
+   - Full guide & free generator: [US Apple ID Tax-Free Billing Guide](https://yunviacard.com/en/guides/us-apple-id-tax-free-address-2027-guide) · [US Tax-Free Address Generator](https://yunviacard.com/en/tools/address-generator)
+
+> **Direct Chrome Extension Download (`v1.0.0`, Zero Permissions, Manifest V3):** Grab the verified ZIP + SHA-256 checksum from the [GitHub Releases page](https://github.com/shensi8312/ai-cloud-billing-decline-reference/releases) (`yunviacard-checkout-helper-v1.0.0.zip`).

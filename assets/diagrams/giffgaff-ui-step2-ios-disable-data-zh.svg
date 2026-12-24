@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="giffgaff 红框实操图 2/2：插卡第一时间关死流量（防 £10 几分钟扣光）">
+  <defs>
+    <linearGradient id="hdr-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="920" height="360" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <path d="M0 16 Q0 0 16 0 H904 Q920 0 920 16 V62 H0 Z" fill="url(#hdr-grad)"/>
+  <text x="24" y="29" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="16" font-weight="800">giffgaff 红框实操图 2/2：插卡第一时间关死流量（防 £10 几分钟扣光）</text>
+  <text x="24" y="49" fill="#c7d2fe" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5" font-weight="500">对照苹果 iOS 真实菜单照着关：只留免费收验证码，彻底锁死 20p/MB 天价漫游流量</text>
+  <text x="896" y="38" text-anchor="end" fill="#a5b4fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700">YUNVIACARD VISUAL GUIDE</text>
+  
+  <!-- Left Phone: Settings > Cellular -->
+  <rect x="24" y="76" width="424" height="220" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <path d="M24 90 Q24 76 38 76 H434 Q448 76 448 90 V108 H24 Z" fill="#1e293b"/>
+  <text x="42" y="96" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13" font-weight="800">iPhone 路径：设置 › 蜂窝网络</text>
+
+  <!-- Red Box 1: Cellular Data & Switching OFF -->
+  <rect x="40" y="120" width="392" height="104" rx="10" fill="#fff5f5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="414" cy="136" r="13" fill="#dc2626"/>
+  <text x="414" y="140.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">1</text>
+  <text x="54" y="143" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14" font-weight="800">蜂窝数据  →  固定选「国内主卡」</text>
+  <line x1="54" y1="156" x2="416" y2="156" stroke="#e2e8f0"/>
+  <text x="54" y="180" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13.5" font-weight="700">允许切换蜂窝数据</text>
+  <rect x="358" y="164" width="44" height="24" rx="12" fill="#cbd5e1"/>
+  <circle cx="370" cy="176" r="9.5" fill="#ffffff"/>
+  <text x="348" y="180" text-anchor="end" fill="#dc2626" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">必须关</text>
+  <text x="54" y="208" fill="#b91c1c" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="600">防止主卡信号弱时，iOS 悄悄切到 giffgaff 偷跑流量！</text>
+
+  <rect x="40" y="234" width="392" height="48" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="54" y="256" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5" font-weight="700">接着点下方「SIM 卡 › giffgaff 副卡」进右图设置 →</text>
+  <text x="54" y="274" fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="11.5">插卡 1–3 分钟自动漫游中国移动或中国联通信号</text>
+
+  <line x1="450" y1="186" x2="468" y2="186" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-err)"/>
+
+  <!-- Right Phone: giffgaff Line Options + 150-day calendar -->
+  <rect x="472" y="76" width="424" height="220" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <path d="M472 90 Q472 76 486 76 H882 Q896 76 896 90 V108 H472 Z" fill="#1e293b"/>
+  <text x="490" y="96" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="13" font-weight="800">giffgaff 副卡 › 蜂窝数据选项</text>
+
+  <!-- Red Box 2: Data Roaming OFF -->
+  <rect x="488" y="120" width="392" height="74" rx="10" fill="#fff5f5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="862" cy="136" r="13" fill="#dc2626"/>
+  <text x="862" y="140.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">2</text>
+  <text x="502" y="144" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14.5" font-weight="800">数据漫游（Data Roaming）</text>
+  <rect x="782" y="128" width="44" height="24" rx="12" fill="#cbd5e1"/>
+  <circle cx="794" cy="140" r="9.5" fill="#ffffff"/>
+  <text x="772" y="144" text-anchor="end" fill="#dc2626" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">关死</text>
+  <text x="502" y="176" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5" font-weight="600">仅保持「启用此号码」开启即可免费收全球验证码</text>
+
+  <!-- Red Box 3: 150-Day Keep-Alive -->
+  <rect x="488" y="204" width="392" height="78" rx="10" fill="#ecfdf5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="862" cy="220" r="13" fill="#dc2626"/>
+  <text x="862" y="224.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="800">3</text>
+  <text x="502" y="229" fill="#065f46" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="14.5" font-weight="800">手机日历设「每 150 天重复提醒」</text>
+  <text x="502" y="251" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12.5" font-weight="600">到期发 1 条任意短信给国内主号（扣 £0.30）即续 180 天</text>
+  <text x="502" y="271" fill="#047857" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">年保号仅 £0.60（不到 6 元）· 首次 £10 稳用 5–10 年</text>
+
+  <rect x="24" y="308" width="872" height="36" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="40" y="330" fill="#92400e" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Segoe UI,sans-serif" font-size="12" font-weight="700">必知红线：  <tspan font-weight="500">只收免费短信不重置 180 天期限！必须每 6 个月内主动发 1 条计费短信（30p）或充值一次。</tspan></text>
+</svg>

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "2027.1",
+  "verifiedAt": "2026-12-24",
+  "license": "MIT",
+  "publisher": "YunviaCard (https://yunviacard.com)",
+  "note": "All UI paths, fees, and toggle names below were verified directly against official documentation (giffgaff.com, support.apple.com, airalo.com, wise.com). Synthetic billing formats are strictly for digital AVS/QA formatting—never submit them as KYC Proof of Address.",
+  "walkthroughs": [
+    {
+      "id": "giffgaff-china-payg-activation",
+      "title": "UK giffgaff Physical SIM in China: £10 PAYG Activation & 180-Day Keep-Alive",
+      "officialSources": [
+        "https://www.giffgaff.com/activate",
+        "https://www.giffgaff.com/roaming-charges"
+      ],
+      "verifiedRatesChina": {
+        "incomingSms": "£0.00 (Free)",
+        "outboundSms": "£0.30 (30p)",
+        "calls": "£1.00 / min",
+        "roamingData": "£0.20 / MB (£204.80 / GB)"
+      },
+      "criticalSteps": [
+        "Open giffgaff.com/activate and enter the 6-character SIM code.",
+        "Scroll past Monthly Rolling / Goodybag plans (UK/EU only) and select Pay as you go -> Add credit £10 minimum.",
+        "Immediately after inserting the SIM on iPhone: Settings > Cellular > Cellular Data = Primary (Home SIM), Allow Cellular Data Switching = OFF.",
+        "Tap SIMs > giffgaff > Cellular Data Options > Data Roaming = OFF (keep Turn On This Line ON for free incoming OTP SMS).",
+        "Set a recurring 150-day calendar reminder to send 1 paid outbound SMS (30p); receiving free SMS alone does NOT reset the 180-day expiry clock."
+      ],
+      "liveGuideEn": "https://yunviacard.com/en/guides/giffgaff-uk-sim-china-activation-keep-alive-guide",
+      "liveGuideZh": "https://yunviacard.com/guides/giffgaff-uk-sim-china-activation-keep-alive-guide"
+    },
+    {
+      "id": "travel-esim-ios-preflight-and-landing-switches",
+      "title": "Outbound Travel eSIM: iPhone Pre-Flight Wi-Fi Install & 3 Landing Anti-Roaming Toggles",
+      "officialSources": [
+        "https://support.apple.com/en-us/118227",
+        "https://www.airalo.com/help"
+      ],
+      "hardwareRule": "Mainland China retail dual-physical-SIM iPhones lack eSIM hardware—use a pre-booked physical travel SIM (e.g., Klook airport pickup or delivery) and apply the same landing switches.",
+      "criticalSteps": [
+        "Before flight on Wi-Fi: Settings > Cellular (or Mobile Service) > Add eSIM > Use QR Code (or Direct Install in Airalo / Saily / Yesim). Label the new line 'Travel eSIM'.",
+        "Keep Travel eSIM Data Roaming OFF until landing so validity clocks start at your destination.",
+        "Upon landing: Set Cellular Data -> Travel eSIM.",
+        "Turn Allow Cellular Data Switching -> OFF (prevents silent fallback to Home SIM roaming!).",
+        "Set Travel eSIM > Data Roaming = ON, and Home SIM > Data Roaming = OFF (keeps Home SIM alive for free bank OTP SMS)."
+      ],
+      "liveFinderEn": "https://yunviacard.com/en/tools/travel-esim-finder",
+      "liveFinderZh": "https://yunviacard.com/tools/travel-esim-finder",
+      "sampleGuides": [
+        "https://yunviacard.com/en/guides/japan-esim-physical-sim-wise-card-2027-guide",
+        "https://yunviacard.com/en/guides/thailand-esim-tourist-sim-wise-card-2027-guide",
+        "https://yunviacard.com/en/guides/singapore-malaysia-esim-sim-card-payment-2027-guide",
+        "https://yunviacard.com/en/guides/uk-europe-30-countries-esim-wise-card-2027-guide"
+      ]
+    },
+    {
+      "id": "us-apple-id-tax-free-oregon-billing",
+      "title": "US Apple Account 0% Sales-Tax Billing Setup (Oregon OR / Delaware DE)",
+      "officialSources": [
+        "https://support.apple.com/en-us/118283"
+      ],
+      "officialPath": "Settings > [Your Name] > Media & Purchases > View Account > Country/Region > Change Country or Region > United States (or account.apple.com)",
+      "mandatoryPrerequisites": [
+        "Spend down account balance to $0.00",
+        "Cancel active subscriptions and wait for period end",
+        "Leave Family Sharing group"
+      ],
+      "recommendedTaxFreeStates": [
+        { "state": "Oregon", "code": "OR", "sampleZip": "97204", "stateTax": "0%", "localTax": "0%" },
+        { "state": "Delaware", "code": "DE", "sampleZip": "19801", "stateTax": "0%", "localTax": "0%" }
+      ],
+      "securityWarning": "Never sign into shared Apple IDs inside device Settings > iCloud (risk of Activation Lock); use your own personal US account inside App Store only.",
+      "liveGuideEn": "https://yunviacard.com/en/guides/us-apple-id-tax-free-address-2027-guide",
+      "liveGuideZh": "https://yunviacard.com/guides/us-apple-id-tax-free-address-2027-guide",
+      "liveToolEn": "https://yunviacard.com/en/tools/address-generator"
+    },
+    {
+      "id": "overseas-pos-atm-reject-dcc",
+      "title": "Overseas POS / ATM Dynamic Currency Conversion (DCC) Rejection Rule",
+      "officialSources": [
+        "https://wise.com/us/blog/dynamic-currency-conversion"
+      ],
+      "typicalDccHiddenMarkup": "6%–13%",
+      "rule": "Whenever an overseas card terminal or ATM asks whether to charge in your home currency ('Continue With Conversion') or local currency ('Continue Without Conversion'), ALWAYS choose Local Currency (JPY / SGD / EUR / GBP / CHF / THB / USD).",
+      "atmTip": "In Europe, avoid tourist blue-and-yellow Euronet ATMs; use major local bank ATMs and always decline conversion.",
+      "liveGuideEn": "https://yunviacard.com/en/guides/wise-personal-vs-credit-card-overseas-travel-2027",
+      "liveGuideZh": "https://yunviacard.com/guides/wise-personal-vs-credit-card-overseas-travel-2027",
+      "liveCardProfileEn": "https://yunviacard.com/en/cards/wise-personal"
+    }
+  ]
+}
