@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "2027.1",
+  "updatedAt": "2026-12-24",
+  "source": "https://yunviacard.com/en/tools/decline-decoder",
+  "errorPlaybooks": [
+    {
+      "slug": "fix-your-card-does-not-support-this-type-of-purchase-chatgpt-2027",
+      "codeBadge": "card_not_supported",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-your-card-does-not-support-this-type-of-purchase-chatgpt-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-your-card-does-not-support-this-type-of-purchase-chatgpt-2027",
+      "summary": "This error means either your issuer blocks recurring cross-border subscriptions or Stripe flags your card's BIN range. Retrying the same card 3+ times triggers an OpenAI 24h velocity lock—stop immediately and switch to a clean supported rail."
+    },
+    {
+      "slug": "fix-prepaid-not-accepted-openai-api-aws-gcp-2027",
+      "codeBadge": "prepaid_not_accepted",
+      "mode": "b2b_api",
+      "urlEn": "https://yunviacard.com/en/guides/fix-prepaid-not-accepted-openai-api-aws-gcp-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-prepaid-not-accepted-openai-api-aws-gcp-2027",
+      "summary": "prepaid_not_accepted is a hard BIN-level merchant block against retail prepaid cards. Changing browsers or ZIP codes will never bypass it—you must use a card registered as Debit or Commercial in Visa/Mastercard BIN tables."
+    },
+    {
+      "slug": "fix-stripe-do-not-honor-05-card-declined-2027",
+      "codeBadge": "do_not_honor (05)",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-stripe-do-not-honor-05-card-declined-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-stripe-do-not-honor-05-card-declined-2027",
+      "summary": "do_not_honor (ISO 05) is your issuing bank's catch-all refusal—the issuer declined the charge without disclosing why to Stripe. Check cross-border switches, checkout IP/timezone coherence, and balance buffers before retrying once."
+    },
+    {
+      "slug": "fix-your-card-was-declined-chatgpt-plus-2027",
+      "codeBadge": "generic_decline",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-your-card-was-declined-chatgpt-plus-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-your-card-was-declined-chatgpt-plus-2027",
+      "summary": "A generic 'Your card was declined' on ChatGPT Plus usually stems from combined Stripe Radar signals: noisy shared proxy IP, missing $5 auth-hold buffer, mismatched AVS ZIP, or a flagged prepaid BIN. Clear all 5 checkpoints before retrying."
+    },
+    {
+      "slug": "fix-we-are-unable-to-authenticate-payment-method-claude-2027",
+      "codeBadge": "authentication_required (3DS)",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-we-are-unable-to-authenticate-payment-method-claude-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-we-are-unable-to-authenticate-payment-method-claude-2027",
+      "summary": "This exact message means the 3D Secure 2.0 (3DS2) authentication challenge failed or timed out—typically caused by browser popup/ad blockers, missed issuer OTP/app approvals, or a virtual card BIN that lacks 3DS2 support."
+    },
+    {
+      "slug": "fix-incorrect-zip-avs-mismatch-stripe-apple-id-2027",
+      "codeBadge": "incorrect_zip (AVS)",
+      "mode": "avs_buffer",
+      "urlEn": "https://yunviacard.com/en/guides/fix-incorrect-zip-avs-mismatch-stripe-apple-id-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-incorrect-zip-avs-mismatch-stripe-apple-id-2027",
+      "summary": "incorrect_zip means the postal code entered at checkout did not match the Address Verification Service (AVS) record stored by your card issuer. Match your card's exact registered ZIP—or set a 0% tax US state (OR/DE/MT/NH/AK) inside your card app first."
+    },
+    {
+      "slug": "fix-insufficient-funds-51-auth-hold-buffer-2027",
+      "codeBadge": "insufficient_funds (51)",
+      "mode": "avs_buffer",
+      "urlEn": "https://yunviacard.com/en/guides/fix-insufficient-funds-51-auth-hold-buffer-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-insufficient-funds-51-auth-hold-buffer-2027",
+      "summary": "Loading exactly $20 for a $20 subscription is the #1 rookie cause of insufficient_funds (ISO 51). Actual hold = plan price + state tax (up to 10.25%) + card FX/conversion fee (1%–3%) + $1–$5 auth hold. Load a $6–$10 buffer and use a 0% tax state."
+    },
+    {
+      "slug": "fix-stripe-fraudulent-high-risk-velocity-lock-2027",
+      "codeBadge": "fraudulent / velocity",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-stripe-fraudulent-high-risk-velocity-lock-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-stripe-fraudulent-high-risk-velocity-lock-2027",
+      "summary": "Stripe's 'fraudulent' decline is an automated Radar risk-score cutoff (typically ≥65–75), not a manual accusation. Retrying immediately extends the lock—pause 24 hours, clean your network/session, and switch to a clean card."
+    },
+    {
+      "slug": "fix-cursor-pro-github-copilot-card-declined-2027",
+      "codeBadge": "Cursor / Copilot",
+      "mode": "consumer_ai",
+      "urlEn": "https://yunviacard.com/en/guides/fix-cursor-pro-github-copilot-card-declined-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-cursor-pro-github-copilot-card-declined-2027",
+      "summary": "Cursor Pro, Vercel, and Linear all run on Stripe + Link, while GitHub Copilot enforces strict 3DS and billing-region checks. Clear Stripe Link cached cards, align your 0% tax ZIP, and use a clean dev card."
+    },
+    {
+      "slug": "fix-aws-gcp-oracle-cloud-card-verification-failed-2027",
+      "codeBadge": "Cloud $1 Verify Fail",
+      "mode": "b2b_api",
+      "urlEn": "https://yunviacard.com/en/guides/fix-aws-gcp-oracle-cloud-card-verification-failed-2027",
+      "urlZh": "https://yunviacard.com/guides/fix-aws-gcp-oracle-cloud-card-verification-failed-2027",
+      "summary": "AWS, GCP, and Oracle Cloud enforce the strictest anti-abuse card checks on the internet. Retail prepaid cards almost always fail—passing reliably requires a regulated commercial/debit BIN (Wise Business / Wise Personal), exact address match, and $5+ available balance."
+    }
+  ]
+}
