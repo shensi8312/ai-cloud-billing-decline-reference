@@ -1,14 +1,21 @@
 {
   "name": "checkout-billing-guard",
-  "version": "1.0.0",
-  "description": "Zero-dependency TypeScript toolkit for client-side IIN/BIN prefix trie lookup, Luhn Mod-10, ISO 13616 IBAN Mod-97, US ABA routing, ISO 9362 SWIFT/BIC, Stripe/AI decline retry policies, US 0% tax ZIP validation, and stateless Cloudflare Edge timezone scoring.",
+  "version": "1.1.0",
+  "description": "Zero-dependency TypeScript AI Agent FinOps toolkit & MCP Server: IIN/BIN prefix trie lookup, Luhn Mod-10, ISO 13616 IBAN Mod-97, US ABA routing, ISO 9362 SWIFT/BIC, Stripe/AI decline circuit-breaker policies, agent spend cap sizing, and PAN/key redaction.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "bin": {
+    "yunviacard-finops-mcp": "./dist/mcp.js"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp.d.ts",
+      "import": "./dist/mcp.js"
     }
   },
   "files": [
@@ -17,6 +24,10 @@
     "LICENSE"
   ],
   "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agent",
+    "finops",
     "payments",
     "stripe",
     "bin-lookup",
@@ -25,12 +36,11 @@
     "iban",
     "swift",
     "aba",
-    "finops",
     "cloudflare",
     "checkout",
     "typescript"
   ],
-  "homepage": "https://yunviacard.com/en/tools/decline-decoder",
+  "homepage": "https://yunviacard.com/en/mcp",
   "repository": {
     "type": "git",
     "url": "https://github.com/shensi8312/ai-cloud-billing-decline-reference.git",

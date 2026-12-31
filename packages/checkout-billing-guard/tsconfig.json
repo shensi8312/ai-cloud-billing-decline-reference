@@ -9,8 +9,9 @@
     "sourceMap": true,
     "outDir": "./dist",
     "rootDir": "./src",
+    "rewriteRelativeImportExtensions": true,
     "skipLibCheck": true
   },
-  "include": ["src/index.ts"],
+  "include": ["src/index.ts", "src/mcp.ts"],
   "exclude": ["src/**/*.test.ts", "dist"]
 }

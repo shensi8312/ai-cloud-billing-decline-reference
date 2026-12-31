@@ -5,14 +5,20 @@ import {
   classifyDeclineCode,
   computeRetryBackoffMs,
   detectCardNetwork,
+  detectSensitivePaymentSecret,
+  estimateAgentSpendCap,
   isValidLuhn,
+  parseRawDeclineLog,
   readCloudflareEdgeSignals,
+  redactSensitivePaymentText,
+  routeFxCardPolicy,
   scoreCheckoutEnvironment,
   validateIban,
   validateSwiftBic,
   validateUsAbaRouting,
   validateUsTaxFreeZip,
 } from "./index.ts";
+import { MCP_TOOLS, handleMcpJsonRpc } from "./mcp.ts";
 
 test("Luhn Mod-10 and card network detection (incl. Mastercard 2-series)", () => {
   assert.equal(isValidLuhn("4242 4242 4242 4242"), true);
@@ -108,4 +114,140 @@ test("Decline retry state machine, US tax-free ZIP checks, and stateless Edge/TZ
     scoreCheckoutEnvironment(edge, "Asia/Singapore", true).score,
     60,
   );
+});
+
+test("AI Agent FinOps helpers: local PAN/key redaction, raw log parsing, spend cap, and FX card routing", () => {
+  const red = redactSensitivePaymentText(
+    "Meta error on card 4242-4242-4242-4242 with key sk-proj-demo1234567890abcdef and Bearer tok_1234567890abcdefghij",
+  );
+  assert.equal(red.redactedPanCount, 1);
+  assert.equal(red.redactedKeyCount, 2);
+  assert.doesNotMatch(red.sanitized, /4242-4242/);
+  assert.doesNotMatch(red.sanitized, /sk-proj-/);
+  assert.equal(
+    detectSensitivePaymentSecret("card 4242424242424242 failed").reason,
+    "pan_detected",
+  );
+  assert.equal(
+    detectSensitivePaymentSecret("using sk-ant-secret1234567890abc").reason,
+    "api_key_detected",
+  );
+  assert.equal(
+    detectSensitivePaymentSecret("prepaid_not_accepted on openai").blocked,
+    false,
+  );
+
+  const parsed = parseRawDeclineLog(
+    '{"error":{"code":"card_declined","decline_code":"prepaid_not_accepted","message":"OpenAI API rejected prepaid card"}}',
+  );
+  assert.equal(parsed.detectedCode, "prepaid_not_accepted");
+  assert.equal(parsed.detectedMerchant, "openai");
+  assert.equal(parsed.circuitBreakerPolicy.action, "trip_breaker_switch_bin");
+  assert.equal(parsed.circuitBreakerPolicy.maxSafeRetries, 0);
+
+  const cap = estimateAgentSpendCap({
+    model: "claude-sonnet",
+    dailyRuns: 500,
+    avgInputTokens: 4000,
+    avgOutputTokens: 1200,
+  });
+  assert.ok(cap.estimatedMonthlyUsd > 200);
+  assert.ok(cap.recommendedCardHardCapUsd >= cap.estimatedMonthlyUsd);
+  assert.ok(cap.annualFxSavingsVsRetailBankUsd > 0);
+
+  const coRoute = routeFxCardPolicy({
+    entityType: "company",
+    country: "SG",
+    monthlyUsd: 4500,
+    primaryUseCase: "ai_api",
+  });
+  assert.equal(coRoute.primarySlug, "airwallex");
+
+  const cnInd = routeFxCardPolicy({
+    entityType: "individual",
+    country: "CN",
+    monthlyUsd: 40,
+    primaryUseCase: "ai_api",
+  });
+  assert.equal(cnInd.primarySlug, "roogoo");
+});
+
+test("Zero-dep MCP JSON-RPC 2.0 server handles initialize, tools/list, all 5 tools, and PAN/key rejection", () => {
+  assert.equal(MCP_TOOLS.length, 5);
+
+  const init = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 1,
+    method: "initialize",
+    params: { protocolVersion: "2025-03-26" },
+  }) as { result: { protocolVersion: string; serverInfo: { name: string } } };
+  assert.equal(init.result.protocolVersion, "2025-03-26");
+  assert.equal(init.result.serverInfo.name, "yunviacard-finops-mcp");
+
+  assert.equal(
+    handleMcpJsonRpc({ jsonrpc: "2.0", method: "notifications/initialized" }),
+    null,
+  );
+
+  const toolsList = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 2,
+    method: "tools/list",
+  }) as { result: { tools: unknown[] } };
+  assert.equal(toolsList.result.tools.length, 5);
+
+  const diag = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 3,
+    method: "tools/call",
+    params: {
+      name: "diagnose_payment_decline",
+      arguments: { error_text: "prepaid_not_accepted", merchant: "openai" },
+    },
+  }) as {
+    result: { isError?: boolean; structuredContent: { detectedCode: string } };
+  };
+  assert.equal(diag.result.isError, undefined);
+  assert.equal(
+    diag.result.structuredContent.detectedCode,
+    "prepaid_not_accepted",
+  );
+
+  const panBlocked = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 4,
+    method: "tools/call",
+    params: {
+      name: "diagnose_payment_decline",
+      arguments: { error_text: "Card 4242 4242 4242 4242 declined" },
+    },
+  }) as { result: { isError?: boolean; structuredContent: { error: string } } };
+  assert.equal(panBlocked.result.isError, true);
+  assert.equal(
+    panBlocked.result.structuredContent.error,
+    "PAN_OR_SECRET_BLOCKED",
+  );
+
+  const binBlocked = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 5,
+    method: "tools/call",
+    params: {
+      name: "check_bin_merchant_fit",
+      arguments: { bin: "4242424242424242", merchant: "openai" },
+    },
+  }) as { result: { isError?: boolean; structuredContent: { error: string } } };
+  assert.equal(binBlocked.result.isError, true);
+  assert.equal(binBlocked.result.structuredContent.error, "PAN_SAFETY_BLOCK");
+
+  const ibanRes = handleMcpJsonRpc({
+    jsonrpc: "2.0",
+    id: 6,
+    method: "tools/call",
+    params: {
+      name: "validate_payout_rail",
+      arguments: { rail_type: "iban", value: "GB29 NWBK 6016 1331 9268 19" },
+    },
+  }) as { result: { structuredContent: { valid: boolean } } };
+  assert.equal(ibanRes.result.structuredContent.valid, true);
 });

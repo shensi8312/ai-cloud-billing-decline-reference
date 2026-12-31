@@ -38,10 +38,46 @@ console.log(validateIban("GB29 NWBK 6016 1331 9268 19").valid); // true
 console.log(validateUsTaxFreeZip("OR", "97205").valid); // true
 ```
 
+## AI Agent FinOps MCP Server (`yunviacard-finops-mcp`)
+
+Run the zero-dependency **Model Context Protocol (MCP)** server locally over stdio, or connect directly to YunviaCard's stateless read-only Streamable HTTP endpoint (`https://yunviacard.com/api/v1/mcp`):
+
+- **`diagnose_payment_decline`** — Parse Stripe / ISO 8583 / OpenAI / AWS / Meta Ads errors into safe retry policies and agent circuit-breaker JSON (blocks raw PANs and API keys).
+- **`calculate_agent_spend_cap`** — Estimate monthly LLM token spend across Claude, GPT-4.1, o3, Gemini 2.5, and DeepSeek with recommended per-card hard monthly caps and 0% FX savings.
+- **`check_bin_merchant_fit`** — Lookup 6–8 digit BINs (strictly rejects >8 digits) and verify AI/cloud/ads merchant compatibility.
+- **`validate_payout_rail`** — Validate ISO 13616 IBAN (Mod-97), 9-digit US ABA routing numbers, and ISO 9362 SWIFT/BIC codes.
+- **`route_fx_card_policy`** — Match entity type, country, and monthly USD spend to a compliant corporate/personal virtual card route.
+
+### Claude Desktop / Cursor (`mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "yunviacard-finops": {
+      "url": "https://yunviacard.com/api/v1/mcp"
+    }
+  }
+}
+```
+
+Or run locally via stdio:
+
+```json
+{
+  "mcpServers": {
+    "yunviacard-finops": {
+      "command": "npx",
+      "args": ["-y", "-p", "checkout-billing-guard", "yunviacard-finops-mcp"]
+    }
+  }
+}
+```
+
 ## Live Free Web Tools (Zero Login, Browser-Local)
 
+- [AI Agent FinOps MCP Server & Live Playground](https://yunviacard.com/en/mcp)
 - [6/8-Digit BIN Lookup](https://yunviacard.com/en/tools/bin-lookup)
-- [Stripe & AI Card Decline Code Decoder](https://yunviacard.com/en/tools/decline-decoder)
+- [Stripe & AI Card Decline Code Decoder & Raw-Log Copilot](https://yunviacard.com/en/tools/decline-decoder)
 - [IBAN, SWIFT/BIC & US ABA Validator](https://yunviacard.com/en/tools/iban-swift-validator)
 - [US 0% Sales-Tax Billing Address Format Tool](https://yunviacard.com/en/tools/address-generator)
 - [Stateless Payment Environment Checker](https://yunviacard.com/en/tools/payment-env-check)

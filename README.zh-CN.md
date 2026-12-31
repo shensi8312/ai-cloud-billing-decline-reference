@@ -8,6 +8,8 @@
 
 ## 免登录免费在线实用工具（中英双语）
 
+- **🔥 新增：AI Agent FinOps MCP 服务（在线 HTTP `https://yunviacard.com/api/v1/mcp` + 零依赖本地 Stdio CLI `yunviacard-finops-mcp`，内置 5 项只读工具与 13–19 位裸卡号/API 密钥强拦截护盾）**：https://yunviacard.com/mcp
+- **🔥 新增：拒付诊断器 Raw Error Log Copilot（100% 浏览器本地自动脱敏卡号与密钥，粘贴 Stripe/OpenAI/AWS 原始报错秒出 Agent 熔断 JSON）**：https://yunviacard.com/tools/decline-decoder
 - **2027 出境旅游 eSIM 与实体电话卡 10 秒推荐器（日/港/新马/英欧/韩/台/泰/美 8 大目的地，区分国行双卡机 vs 海外 eSIM 机）**：https://yunviacard.com/tools/travel-esim-finder
 - **2027 ChatGPT Plus / Claude / 美区 App 充值省钱比价器（Wise 个人卡 vs Roogoo + OKX L2 vs 礼品卡/代充实算）**：https://yunviacard.com/tools/subscription-savings-calculator
 - **IBAN（ISO 13616 Mod-97）/ SWIFT-BIC / 美国 ABA Routing 离线校验与港新美英欧银行速查**：https://yunviacard.com/tools/iban-swift-validator

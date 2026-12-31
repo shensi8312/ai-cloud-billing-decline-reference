@@ -11,6 +11,11 @@ Open-source, machine-readable reference datasets and FinOps troubleshooting chec
 
 Maintained by **[YunviaCard](https://yunviacard.com/)** — an independent bilingual (EN/ZH) payment utility, carrier eSIM directory, and global corporate/virtual card comparison hub.
 
+> **NEW — Live AI Agent FinOps MCP Server (Zero Login, Read-Only, PAN/Key Guard):**
+> - **Hosted Streamable HTTP JSON-RPC 2.0 Endpoint:** `https://yunviacard.com/api/v1/mcp` ([Live Browser Playground & IDE Configs](https://yunviacard.com/en/mcp) · [中文调试台](https://yunviacard.com/mcp))
+> - **Local Zero-Dependency Stdio CLI:** `npx -y -p checkout-billing-guard yunviacard-finops-mcp` (5 tools: `diagnose_payment_decline`, `calculate_agent_spend_cap`, `check_bin_merchant_fit`, `validate_payout_rail`, `route_fx_card_policy`)
+> - **Browser-Local Raw Error Log Copilot:** [Paste Stripe / OpenAI / AWS / Meta Error Logs → Auto-Redacts PANs & API Keys → Agent Circuit-Breaker JSON](https://yunviacard.com/en/tools/decline-decoder)
+
 > **Interactive No-Signup Web Utilities (Free):**
 > - [2027 Outbound Travel eSIM & Physical SIM Finder (8 Destinations: JP / HK / SG-MY / UK-EU / KR / TW / TH / US, China Dual-SIM vs eSIM Check)](https://yunviacard.com/en/tools/travel-esim-finder) ([中文版](https://yunviacard.com/tools/travel-esim-finder))
 > - [2027 AI & US App Subscription Savings Calculator (Wise Personal vs Roogoo + OKX L2 vs Gift Cards & Resellers)](https://yunviacard.com/en/tools/subscription-savings-calculator) ([中文版](https://yunviacard.com/tools/subscription-savings-calculator))
