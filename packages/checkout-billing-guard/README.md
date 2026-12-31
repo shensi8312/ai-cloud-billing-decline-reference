@@ -1,5 +1,7 @@
 # checkout-billing-guard
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3)
+
 Zero-dependency TypeScript toolkit for SaaS & cross-border checkout pre-flight validation, built and maintained by [YunviaCard](https://yunviacard.com/en/).
 
 ## Features
