@@ -2,6 +2,8 @@
 
 > [English README](./README.md) · 由独立双语金融科技与工具站 **[YunviaCard](https://yunviacard.com/)** 持续维护（MIT 开源协议，不含任何敏感账号或闭源业务代码）。
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3)
+
 本仓库汇总了出海研发团队、独立开发者与跨境企业在接入 **OpenAI API / Claude / Cursor / AWS / GCP / Stripe / Meta Ads** 以及配置 **海外合规企业卡与保号电话卡** 过程中最常遇到的机器可读参考 JSON 数据集。
 
 ---

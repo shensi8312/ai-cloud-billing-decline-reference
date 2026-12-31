@@ -2,6 +2,8 @@
 
 > **[中文文档 / Chinese FinOps & SIM Guide (README.zh-CN.md)](./README.zh-CN.md)** · **[YunviaCard Interactive Hub](https://yunviacard.com/)**
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3)
+
 Open-source, machine-readable reference datasets and FinOps troubleshooting checklists for developers, SaaS founders, and cross-border teams dealing with:
 - **Stripe / ISO 8583 card declines** (`prepaid_not_accepted`, `do_not_honor`, `risk_payment_hold`)
 - **OpenAI API / Claude / Cursor / AWS / GCP / Meta Ads BIN & AVS rules**
